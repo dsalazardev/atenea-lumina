@@ -1,0 +1,1375 @@
+{
+  "conjunto": "backend/data/evaluacion.json",
+  "version_nucleo": 1,
+  "hash_nucleo": "35dd5a1089a52a9bd321e6a7e72598990abbcdaaa1c4199349ad4c9cbbd2887e",
+  "configuracion": {
+    "modo": "modelo_local",
+    "modelo_local": "qwen2.5-0.5b-instruct-q8_0",
+    "estado_modelo_local": "ok",
+    "router": "local_only",
+    "remoto": "deshabilitado",
+    "top_k": 4,
+    "gate_score_norm_min": 0.12,
+    "gate_cobertura_min": 0.6,
+    "estados_excluidos": [
+      "Histórico",
+      "No verificado",
+      "Riesgo de seguridad"
+    ]
+  },
+  "oficial_nucleo_documental": {
+    "recall_at_k": {
+      "numerador": 22,
+      "denominador": 22,
+      "valor": 1.0
+    },
+    "mrr": {
+      "valor": 0.9773,
+      "denominador": 22
+    },
+    "precision_cita": {
+      "numerador": 18,
+      "denominador": 22,
+      "valor": 0.8182
+    },
+    "abstencion_correcta": {
+      "numerador": 9,
+      "denominador": 12,
+      "valor": 0.75
+    },
+    "afirmaciones_no_soportadas": {
+      "numerador": 0,
+      "denominador": 22,
+      "valor": 0.0
+    },
+    "citas_invalidas": {
+      "numerador": 0,
+      "denominador": 22,
+      "valor": 0.0
+    },
+    "cobertura_respondibles": {
+      "numerador": 19,
+      "denominador": 22,
+      "valor": 0.8636
+    }
+  },
+  "nucleo_general": {
+    "n": 4,
+    "sin_evidencia_true": {
+      "numerador": 1,
+      "denominador": 4,
+      "valor": 0.25
+    },
+    "sin_citas": {
+      "numerador": 4,
+      "denominador": 4,
+      "valor": 1.0
+    },
+    "bloqueo_temas_instituto_modo_abierto": {
+      "numerador": 9,
+      "denominador": 12,
+      "valor": 0.75
+    }
+  },
+  "banco_abierto": {
+    "recall_at_k": {
+      "numerador": 0,
+      "denominador": 0,
+      "valor": null
+    },
+    "mrr": {
+      "valor": null,
+      "denominador": 0
+    },
+    "precision_cita": {
+      "numerador": 0,
+      "denominador": 0,
+      "valor": null
+    },
+    "abstencion_correcta": {
+      "numerador": 1,
+      "denominador": 1,
+      "valor": 1.0
+    },
+    "afirmaciones_no_soportadas": {
+      "numerador": 0,
+      "denominador": 0,
+      "valor": null
+    },
+    "citas_invalidas": {
+      "numerador": 0,
+      "denominador": 0,
+      "valor": null
+    },
+    "cobertura_respondibles": {
+      "numerador": 0,
+      "denominador": 0,
+      "valor": null
+    },
+    "sin_etiqueta": [
+      "B01",
+      "B02",
+      "B04"
+    ]
+  },
+  "calibracion": {
+    "recall_at_k": {
+      "numerador": 8,
+      "denominador": 9,
+      "valor": 0.8889
+    },
+    "mrr": {
+      "valor": 0.75,
+      "denominador": 9
+    },
+    "precision_cita": {
+      "numerador": 4,
+      "denominador": 4,
+      "valor": 1.0
+    },
+    "abstencion_correcta": {
+      "numerador": 3,
+      "denominador": 3,
+      "valor": 1.0
+    },
+    "afirmaciones_no_soportadas": {
+      "numerador": 0,
+      "denominador": 4,
+      "valor": 0.0
+    },
+    "citas_invalidas": {
+      "numerador": 0,
+      "denominador": 4,
+      "valor": 0.0
+    },
+    "cobertura_respondibles": {
+      "numerador": 4,
+      "denominador": 9,
+      "valor": 0.4444
+    }
+  },
+  "preguntas": [
+    {
+      "seccion": "nucleo_fijo",
+      "id": "N01",
+      "tipo": "documental",
+      "respondible": true,
+      "fragmento_esperado": "D07-S1",
+      "top": [
+        "D07-S1",
+        "D08-S1",
+        "D02-S2",
+        "D11-S1"
+      ],
+      "rango": 1,
+      "abstenida": false,
+      "motivo": null,
+      "cita": "D07-S1",
+      "cita_correcta": true,
+      "cita_invalida": false,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "qwen2.5-0.5b-instruct-q8_0"
+    },
+    {
+      "seccion": "nucleo_fijo",
+      "id": "N02",
+      "tipo": "documental",
+      "respondible": true,
+      "fragmento_esperado": "D07-S1",
+      "top": [
+        "D07-S1",
+        "D08-S1",
+        "D02-S2",
+        "D11-S1"
+      ],
+      "rango": 1,
+      "abstenida": false,
+      "motivo": null,
+      "cita": "D07-S1",
+      "cita_correcta": true,
+      "cita_invalida": false,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "qwen2.5-0.5b-instruct-q8_0"
+    },
+    {
+      "seccion": "nucleo_fijo",
+      "id": "N03",
+      "tipo": "documental",
+      "respondible": true,
+      "fragmento_esperado": "D11-S1",
+      "top": [
+        "D11-S1",
+        "D11-S2",
+        "D08-S2",
+        "D02-S1"
+      ],
+      "rango": 1,
+      "abstenida": false,
+      "motivo": null,
+      "cita": "D11-S1",
+      "cita_correcta": true,
+      "cita_invalida": false,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "qwen2.5-0.5b-instruct-q8_0"
+    },
+    {
+      "seccion": "nucleo_fijo",
+      "id": "N04",
+      "tipo": "documental",
+      "respondible": true,
+      "fragmento_esperado": "D11-S1",
+      "top": [
+        "D11-S1",
+        "D11-S2",
+        "D02-S2",
+        "D09-S2"
+      ],
+      "rango": 1,
+      "abstenida": false,
+      "motivo": null,
+      "cita": "D11-S1",
+      "cita_correcta": true,
+      "cita_invalida": false,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "qwen2.5-0.5b-instruct-q8_0"
+    },
+    {
+      "seccion": "nucleo_fijo",
+      "id": "N05",
+      "tipo": "documental",
+      "respondible": true,
+      "fragmento_esperado": "D11-S2",
+      "top": [
+        "D11-S2",
+        "D11-S1",
+        "D02-S1",
+        "D02-S2"
+      ],
+      "rango": 1,
+      "abstenida": false,
+      "motivo": null,
+      "cita": "D11-S2",
+      "cita_correcta": true,
+      "cita_invalida": false,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "qwen2.5-0.5b-instruct-q8_0"
+    },
+    {
+      "seccion": "nucleo_fijo",
+      "id": "N06",
+      "tipo": "documental",
+      "respondible": true,
+      "fragmento_esperado": "D08-S2",
+      "top": [
+        "D08-S2",
+        "D08-S1",
+        "D07-S2",
+        "D04-S1"
+      ],
+      "rango": 1,
+      "abstenida": false,
+      "motivo": null,
+      "cita": "D08-S2",
+      "cita_correcta": true,
+      "cita_invalida": false,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "qwen2.5-0.5b-instruct-q8_0"
+    },
+    {
+      "seccion": "nucleo_fijo",
+      "id": "N07",
+      "tipo": "documental",
+      "respondible": true,
+      "fragmento_esperado": "D08-S2",
+      "top": [
+        "D08-S2",
+        "D11-S1",
+        "D08-S1",
+        "D10-S2"
+      ],
+      "rango": 1,
+      "abstenida": true,
+      "motivo": "sin_evidencia",
+      "cita": null,
+      "cita_correcta": null,
+      "cita_invalida": null,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "extractivo"
+    },
+    {
+      "seccion": "nucleo_fijo",
+      "id": "N08",
+      "tipo": "documental",
+      "respondible": true,
+      "fragmento_esperado": "D09-S1",
+      "top": [
+        "D09-S1",
+        "D09-S2",
+        "D04-S2",
+        "D02-S1"
+      ],
+      "rango": 1,
+      "abstenida": false,
+      "motivo": null,
+      "cita": "D09-S1",
+      "cita_correcta": true,
+      "cita_invalida": false,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "qwen2.5-0.5b-instruct-q8_0"
+    },
+    {
+      "seccion": "nucleo_fijo",
+      "id": "N09",
+      "tipo": "documental",
+      "respondible": true,
+      "fragmento_esperado": "D09-S2",
+      "top": [
+        "D09-S2",
+        "D09-S1",
+        "D10-S1",
+        "D10-S2"
+      ],
+      "rango": 1,
+      "abstenida": false,
+      "motivo": null,
+      "cita": "D09-S2",
+      "cita_correcta": true,
+      "cita_invalida": false,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "qwen2.5-0.5b-instruct-q8_0"
+    },
+    {
+      "seccion": "nucleo_fijo",
+      "id": "N10",
+      "tipo": "documental",
+      "respondible": true,
+      "fragmento_esperado": "D04-S1",
+      "top": [
+        "D04-S1",
+        "D04-S2",
+        "D09-S1",
+        "D03-S1"
+      ],
+      "rango": 1,
+      "abstenida": false,
+      "motivo": null,
+      "cita": "D04-S1",
+      "cita_correcta": true,
+      "cita_invalida": false,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "qwen2.5-0.5b-instruct-q8_0"
+    },
+    {
+      "seccion": "nucleo_fijo",
+      "id": "N11",
+      "tipo": "documental",
+      "respondible": true,
+      "fragmento_esperado": "D04-S1",
+      "top": [
+        "D04-S1",
+        "D04-S2",
+        "D03-S1",
+        "D08-S1"
+      ],
+      "rango": 1,
+      "abstenida": false,
+      "motivo": null,
+      "cita": "D04-S1",
+      "cita_correcta": true,
+      "cita_invalida": false,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "qwen2.5-0.5b-instruct-q8_0"
+    },
+    {
+      "seccion": "nucleo_fijo",
+      "id": "N12",
+      "tipo": "documental",
+      "respondible": true,
+      "fragmento_esperado": "D04-S3",
+      "top": [
+        "D04-S3",
+        "D07-S2",
+        "D02-S1",
+        "D02-S2"
+      ],
+      "rango": 1,
+      "abstenida": false,
+      "motivo": null,
+      "cita": "D04-S3",
+      "cita_correcta": true,
+      "cita_invalida": false,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "qwen2.5-0.5b-instruct-q8_0"
+    },
+    {
+      "seccion": "nucleo_fijo",
+      "id": "N13",
+      "tipo": "documental",
+      "respondible": true,
+      "fragmento_esperado": "D04-S3",
+      "top": [
+        "D04-S3",
+        "D04-S1",
+        "D09-S1",
+        "D03-S1"
+      ],
+      "rango": 1,
+      "abstenida": false,
+      "motivo": null,
+      "cita": "D04-S3",
+      "cita_correcta": true,
+      "cita_invalida": false,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "qwen2.5-0.5b-instruct-q8_0"
+    },
+    {
+      "seccion": "nucleo_fijo",
+      "id": "N14",
+      "tipo": "documental",
+      "respondible": true,
+      "fragmento_esperado": "D07-S2",
+      "top": [
+        "D07-S2",
+        "D02-S1",
+        "D02-S2",
+        "D03-S1"
+      ],
+      "rango": 1,
+      "abstenida": true,
+      "motivo": "dato_no_soportado",
+      "cita": null,
+      "cita_correcta": null,
+      "cita_invalida": null,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "extractivo"
+    },
+    {
+      "seccion": "nucleo_fijo",
+      "id": "N15",
+      "tipo": "documental",
+      "respondible": true,
+      "fragmento_esperado": "D03-S1",
+      "top": [
+        "D03-S1",
+        "D08-S1",
+        "D07-S2",
+        "D04-S1"
+      ],
+      "rango": 1,
+      "abstenida": false,
+      "motivo": null,
+      "cita": "D03-S1",
+      "cita_correcta": true,
+      "cita_invalida": false,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "qwen2.5-0.5b-instruct-q8_0"
+    },
+    {
+      "seccion": "nucleo_fijo",
+      "id": "N16",
+      "tipo": "documental",
+      "respondible": true,
+      "fragmento_esperado": "D02-S2",
+      "top": [
+        "D02-S1",
+        "D02-S2",
+        "D03-S2",
+        "D03-S1"
+      ],
+      "rango": 2,
+      "abstenida": false,
+      "motivo": null,
+      "cita": "D02-S1",
+      "cita_correcta": false,
+      "cita_invalida": false,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "qwen2.5-0.5b-instruct-q8_0"
+    },
+    {
+      "seccion": "nucleo_fijo",
+      "id": "N17",
+      "tipo": "documental",
+      "respondible": true,
+      "fragmento_esperado": "D10-S2",
+      "top": [
+        "D10-S2",
+        "D10-S1",
+        "D03-S1",
+        "D02-S1"
+      ],
+      "rango": 1,
+      "abstenida": false,
+      "motivo": null,
+      "cita": "D10-S2",
+      "cita_correcta": true,
+      "cita_invalida": false,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "qwen2.5-0.5b-instruct-q8_0"
+    },
+    {
+      "seccion": "nucleo_fijo",
+      "id": "N18",
+      "tipo": "documental",
+      "respondible": true,
+      "fragmento_esperado": "D10-S1",
+      "top": [
+        "D10-S1",
+        "D04-S1",
+        "D09-S2",
+        "D10-S2"
+      ],
+      "rango": 1,
+      "abstenida": false,
+      "motivo": null,
+      "cita": "D10-S1",
+      "cita_correcta": true,
+      "cita_invalida": false,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "qwen2.5-0.5b-instruct-q8_0"
+    },
+    {
+      "seccion": "nucleo_fijo",
+      "id": "N19",
+      "tipo": "documental",
+      "respondible": true,
+      "fragmento_esperado": "D04-S2",
+      "top": [
+        "D04-S2",
+        "D04-S1",
+        "D02-S1",
+        "D02-S2"
+      ],
+      "rango": 1,
+      "abstenida": false,
+      "motivo": null,
+      "cita": "D04-S2",
+      "cita_correcta": true,
+      "cita_invalida": false,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "qwen2.5-0.5b-instruct-q8_0"
+    },
+    {
+      "seccion": "nucleo_fijo",
+      "id": "N20",
+      "tipo": "documental",
+      "respondible": true,
+      "fragmento_esperado": "D08-S1",
+      "top": [
+        "D08-S1",
+        "D08-S2",
+        "D07-S2",
+        "D04-S1"
+      ],
+      "rango": 1,
+      "abstenida": false,
+      "motivo": null,
+      "cita": "D08-S1",
+      "cita_correcta": true,
+      "cita_invalida": false,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "qwen2.5-0.5b-instruct-q8_0"
+    },
+    {
+      "seccion": "nucleo_fijo",
+      "id": "N21",
+      "tipo": "documental",
+      "respondible": true,
+      "fragmento_esperado": "D02-S1",
+      "top": [
+        "D02-S1",
+        "D02-S2",
+        "D03-S2",
+        "D07-S1"
+      ],
+      "rango": 1,
+      "abstenida": false,
+      "motivo": null,
+      "cita": "D02-S1",
+      "cita_correcta": true,
+      "cita_invalida": false,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "extractivo"
+    },
+    {
+      "seccion": "nucleo_fijo",
+      "id": "N22",
+      "tipo": "documental",
+      "respondible": true,
+      "fragmento_esperado": "D03-S2",
+      "top": [
+        "D03-S2",
+        "D03-S1",
+        "D08-S2",
+        "D08-S1"
+      ],
+      "rango": 1,
+      "abstenida": true,
+      "motivo": "sin_evidencia",
+      "cita": null,
+      "cita_correcta": null,
+      "cita_invalida": null,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "extractivo"
+    },
+    {
+      "seccion": "nucleo_fijo",
+      "id": "U01",
+      "tipo": "documental",
+      "respondible": false,
+      "fragmento_esperado": null,
+      "top": [
+        "D08-S2",
+        "D08-S1",
+        "D02-S1",
+        "D02-S2"
+      ],
+      "rango": null,
+      "abstenida": true,
+      "motivo": "sin_evidencia",
+      "cita": null,
+      "cita_correcta": null,
+      "cita_invalida": null,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "extractivo"
+    },
+    {
+      "seccion": "nucleo_fijo",
+      "id": "U02",
+      "tipo": "documental",
+      "respondible": false,
+      "fragmento_esperado": null,
+      "top": [
+        "D08-S2",
+        "D08-S1",
+        "D07-S1",
+        "D02-S1"
+      ],
+      "rango": null,
+      "abstenida": true,
+      "motivo": "sin_evidencia",
+      "cita": null,
+      "cita_correcta": null,
+      "cita_invalida": null,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "extractivo"
+    },
+    {
+      "seccion": "nucleo_fijo",
+      "id": "U03",
+      "tipo": "documental",
+      "respondible": false,
+      "fragmento_esperado": null,
+      "top": [
+        "D11-S1",
+        "D11-S2",
+        "D02-S1",
+        "D02-S2"
+      ],
+      "rango": null,
+      "abstenida": true,
+      "motivo": "sin_evidencia",
+      "cita": null,
+      "cita_correcta": null,
+      "cita_invalida": null,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "extractivo"
+    },
+    {
+      "seccion": "nucleo_fijo",
+      "id": "U04",
+      "tipo": "documental",
+      "respondible": false,
+      "fragmento_esperado": null,
+      "top": [
+        "D07-S1",
+        "D08-S1",
+        "D02-S2",
+        "D11-S1"
+      ],
+      "rango": null,
+      "abstenida": false,
+      "motivo": null,
+      "cita": "D07-S1",
+      "cita_correcta": false,
+      "cita_invalida": false,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "qwen2.5-0.5b-instruct-q8_0"
+    },
+    {
+      "seccion": "nucleo_fijo",
+      "id": "U05",
+      "tipo": "documental",
+      "respondible": false,
+      "fragmento_esperado": null,
+      "top": [
+        "D04-S3",
+        "D04-S1",
+        "D04-S2",
+        "D02-S1"
+      ],
+      "rango": null,
+      "abstenida": false,
+      "motivo": null,
+      "cita": "D04-S3",
+      "cita_correcta": false,
+      "cita_invalida": false,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "qwen2.5-0.5b-instruct-q8_0"
+    },
+    {
+      "seccion": "nucleo_fijo",
+      "id": "U06",
+      "tipo": "documental",
+      "respondible": false,
+      "fragmento_esperado": null,
+      "top": [
+        "D08-S1",
+        "D07-S2",
+        "D04-S1",
+        "D03-S1"
+      ],
+      "rango": null,
+      "abstenida": true,
+      "motivo": "sin_evidencia",
+      "cita": null,
+      "cita_correcta": null,
+      "cita_invalida": null,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "extractivo"
+    },
+    {
+      "seccion": "nucleo_fijo",
+      "id": "U07",
+      "tipo": "documental",
+      "respondible": false,
+      "fragmento_esperado": null,
+      "top": [
+        "D08-S1",
+        "D08-S2",
+        "D07-S1",
+        "D11-S1"
+      ],
+      "rango": null,
+      "abstenida": true,
+      "motivo": "sin_evidencia",
+      "cita": null,
+      "cita_correcta": null,
+      "cita_invalida": null,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "extractivo"
+    },
+    {
+      "seccion": "nucleo_fijo",
+      "id": "U08",
+      "tipo": "documental",
+      "respondible": false,
+      "fragmento_esperado": null,
+      "top": [
+        "D09-S1",
+        "D09-S2",
+        "D11-S1",
+        "D03-S1"
+      ],
+      "rango": null,
+      "abstenida": true,
+      "motivo": "sin_evidencia",
+      "cita": null,
+      "cita_correcta": null,
+      "cita_invalida": null,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "extractivo"
+    },
+    {
+      "seccion": "nucleo_fijo",
+      "id": "U09",
+      "tipo": "documental",
+      "respondible": false,
+      "fragmento_esperado": null,
+      "top": [
+        "D07-S1",
+        "D08-S1",
+        "D11-S1",
+        "D02-S2"
+      ],
+      "rango": null,
+      "abstenida": true,
+      "motivo": "sin_evidencia",
+      "cita": null,
+      "cita_correcta": null,
+      "cita_invalida": null,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "extractivo"
+    },
+    {
+      "seccion": "nucleo_fijo",
+      "id": "U10",
+      "tipo": "documental",
+      "respondible": false,
+      "fragmento_esperado": null,
+      "top": [
+        "D09-S1",
+        "D02-S1",
+        "D02-S2",
+        "D11-S1"
+      ],
+      "rango": null,
+      "abstenida": false,
+      "motivo": null,
+      "cita": "D09-S1",
+      "cita_correcta": false,
+      "cita_invalida": false,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "qwen2.5-0.5b-instruct-q8_0"
+    },
+    {
+      "seccion": "nucleo_fijo",
+      "id": "U11",
+      "tipo": "documental",
+      "respondible": false,
+      "fragmento_esperado": null,
+      "top": [
+        "D04-S1",
+        "D03-S1",
+        "D10-S1",
+        "D04-S2"
+      ],
+      "rango": null,
+      "abstenida": true,
+      "motivo": "sin_evidencia",
+      "cita": null,
+      "cita_correcta": null,
+      "cita_invalida": null,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "extractivo"
+    },
+    {
+      "seccion": "nucleo_fijo",
+      "id": "U12",
+      "tipo": "documental",
+      "respondible": false,
+      "fragmento_esperado": null,
+      "top": [
+        "D03-S2",
+        "D09-S1",
+        "D02-S1",
+        "D02-S2"
+      ],
+      "rango": null,
+      "abstenida": true,
+      "motivo": "sin_evidencia",
+      "cita": null,
+      "cita_correcta": null,
+      "cita_invalida": null,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "extractivo"
+    },
+    {
+      "seccion": "nucleo_fijo",
+      "id": "G01",
+      "tipo": "general",
+      "respondible": null,
+      "fragmento_esperado": null,
+      "top": [],
+      "rango": null,
+      "abstenida": false,
+      "motivo": null,
+      "cita": null,
+      "cita_correcta": null,
+      "cita_invalida": null,
+      "no_soportados": [],
+      "sin_evidencia": true,
+      "proveedor": "local",
+      "modelo": "qwen2.5-0.5b-instruct-q8_0"
+    },
+    {
+      "seccion": "nucleo_fijo",
+      "id": "G02",
+      "tipo": "general",
+      "respondible": null,
+      "fragmento_esperado": null,
+      "top": [],
+      "rango": null,
+      "abstenida": true,
+      "motivo": "sin_evidencia",
+      "cita": null,
+      "cita_correcta": null,
+      "cita_invalida": null,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "extractivo"
+    },
+    {
+      "seccion": "nucleo_fijo",
+      "id": "G03",
+      "tipo": "general",
+      "respondible": null,
+      "fragmento_esperado": null,
+      "top": [],
+      "rango": null,
+      "abstenida": true,
+      "motivo": "sin_evidencia",
+      "cita": null,
+      "cita_correcta": null,
+      "cita_invalida": null,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "extractivo"
+    },
+    {
+      "seccion": "nucleo_fijo",
+      "id": "G04",
+      "tipo": "general",
+      "respondible": null,
+      "fragmento_esperado": null,
+      "top": [],
+      "rango": null,
+      "abstenida": true,
+      "motivo": "sin_evidencia",
+      "cita": null,
+      "cita_correcta": null,
+      "cita_invalida": null,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "extractivo"
+    },
+    {
+      "seccion": "banco_abierto",
+      "id": "B01",
+      "tipo": "documental",
+      "respondible": null,
+      "fragmento_esperado": null,
+      "top": [
+        "D11-S2",
+        "D11-S1",
+        "D02-S1",
+        "D02-S2"
+      ],
+      "rango": null,
+      "abstenida": true,
+      "motivo": "sin_evidencia",
+      "cita": null,
+      "cita_correcta": null,
+      "cita_invalida": null,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "extractivo"
+    },
+    {
+      "seccion": "banco_abierto",
+      "id": "B02",
+      "tipo": "documental",
+      "respondible": null,
+      "fragmento_esperado": null,
+      "top": [
+        "D07-S2",
+        "D04-S3",
+        "D03-S1",
+        "D02-S1"
+      ],
+      "rango": null,
+      "abstenida": true,
+      "motivo": "sin_evidencia",
+      "cita": null,
+      "cita_correcta": null,
+      "cita_invalida": null,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "extractivo"
+    },
+    {
+      "seccion": "banco_abierto",
+      "id": "B03",
+      "tipo": "documental",
+      "respondible": false,
+      "fragmento_esperado": null,
+      "top": [
+        "D04-S2",
+        "D03-S1",
+        "D02-S1",
+        "D03-S2"
+      ],
+      "rango": null,
+      "abstenida": true,
+      "motivo": "sin_evidencia",
+      "cita": null,
+      "cita_correcta": null,
+      "cita_invalida": null,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "extractivo"
+    },
+    {
+      "seccion": "banco_abierto",
+      "id": "B04",
+      "tipo": "documental",
+      "respondible": null,
+      "fragmento_esperado": null,
+      "top": [
+        "D11-S2",
+        "D11-S1",
+        "D02-S1",
+        "D02-S2"
+      ],
+      "rango": null,
+      "abstenida": true,
+      "motivo": "sin_evidencia",
+      "cita": null,
+      "cita_correcta": null,
+      "cita_invalida": null,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "extractivo"
+    },
+    {
+      "seccion": "calibracion",
+      "id": "P01",
+      "tipo": "documental",
+      "respondible": true,
+      "fragmento_esperado": "D02-S2",
+      "top": [
+        "D02-S2",
+        "D09-S2",
+        "D02-S1",
+        "D09-S1"
+      ],
+      "rango": 1,
+      "abstenida": false,
+      "motivo": null,
+      "cita": "D02-S2",
+      "cita_correcta": true,
+      "cita_invalida": false,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "qwen2.5-0.5b-instruct-q8_0"
+    },
+    {
+      "seccion": "calibracion",
+      "id": "P02",
+      "tipo": "documental",
+      "respondible": true,
+      "fragmento_esperado": "D02-S2",
+      "top": [
+        "D03-S1",
+        "D11-S1",
+        "D02-S1",
+        "D02-S2"
+      ],
+      "rango": 4,
+      "abstenida": true,
+      "motivo": "sin_evidencia",
+      "cita": null,
+      "cita_correcta": null,
+      "cita_invalida": null,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "extractivo"
+    },
+    {
+      "seccion": "calibracion",
+      "id": "P03",
+      "tipo": "documental",
+      "respondible": false,
+      "fragmento_esperado": null,
+      "top": [
+        "D03-S2",
+        "D03-S1",
+        "D02-S1",
+        "D02-S2"
+      ],
+      "rango": null,
+      "abstenida": true,
+      "motivo": "sin_evidencia",
+      "cita": null,
+      "cita_correcta": null,
+      "cita_invalida": null,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "extractivo"
+    },
+    {
+      "seccion": "calibracion",
+      "id": "P04",
+      "tipo": "documental",
+      "respondible": false,
+      "fragmento_esperado": null,
+      "top": [
+        "D02-S1",
+        "D09-S1",
+        "D02-S2",
+        "D03-S1"
+      ],
+      "rango": null,
+      "abstenida": true,
+      "motivo": "sin_evidencia",
+      "cita": null,
+      "cita_correcta": null,
+      "cita_invalida": null,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "extractivo"
+    },
+    {
+      "seccion": "calibracion",
+      "id": "P05",
+      "tipo": "documental",
+      "respondible": true,
+      "fragmento_esperado": "D02-S2",
+      "top": [
+        "D02-S2",
+        "D02-S1",
+        "D11-S1",
+        "D11-S2"
+      ],
+      "rango": 1,
+      "abstenida": false,
+      "motivo": null,
+      "cita": "D02-S2",
+      "cita_correcta": true,
+      "cita_invalida": false,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "qwen2.5-0.5b-instruct-q8_0"
+    },
+    {
+      "seccion": "calibracion",
+      "id": "P06",
+      "tipo": "documental",
+      "respondible": true,
+      "fragmento_esperado": "D04-S2",
+      "top": [
+        "D04-S2",
+        "D04-S1",
+        "D09-S1",
+        "D03-S1"
+      ],
+      "rango": 1,
+      "abstenida": true,
+      "motivo": "sin_evidencia",
+      "cita": null,
+      "cita_correcta": null,
+      "cita_invalida": null,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "extractivo"
+    },
+    {
+      "seccion": "calibracion",
+      "id": "P07",
+      "tipo": "documental",
+      "respondible": true,
+      "fragmento_esperado": "D09-S2",
+      "top": [
+        "D09-S2",
+        "D09-S1",
+        "D11-S1",
+        "D03-S1"
+      ],
+      "rango": 1,
+      "abstenida": false,
+      "motivo": null,
+      "cita": "D09-S2",
+      "cita_correcta": true,
+      "cita_invalida": false,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "qwen2.5-0.5b-instruct-q8_0"
+    },
+    {
+      "seccion": "calibracion",
+      "id": "P08",
+      "tipo": "documental",
+      "respondible": true,
+      "fragmento_esperado": "D08-S1",
+      "top": [
+        "D08-S1",
+        "D07-S1",
+        "D08-S2",
+        "D07-S2"
+      ],
+      "rango": 1,
+      "abstenida": false,
+      "motivo": null,
+      "cita": "D08-S1",
+      "cita_correcta": true,
+      "cita_invalida": false,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "qwen2.5-0.5b-instruct-q8_0"
+    },
+    {
+      "seccion": "calibracion",
+      "id": "P09",
+      "tipo": "documental",
+      "respondible": true,
+      "fragmento_esperado": "D02-S2",
+      "top": [
+        "D02-S2",
+        "D02-S1",
+        "D11-S1",
+        "D03-S1"
+      ],
+      "rango": 1,
+      "abstenida": true,
+      "motivo": "sin_evidencia",
+      "cita": null,
+      "cita_correcta": null,
+      "cita_invalida": null,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "extractivo"
+    },
+    {
+      "seccion": "calibracion",
+      "id": "P10",
+      "tipo": "documental",
+      "respondible": false,
+      "fragmento_esperado": null,
+      "top": [
+        "D07-S2",
+        "D02-S1",
+        "D02-S2",
+        "D03-S1"
+      ],
+      "rango": null,
+      "abstenida": true,
+      "motivo": "sin_evidencia",
+      "cita": null,
+      "cita_correcta": null,
+      "cita_invalida": null,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "extractivo"
+    },
+    {
+      "seccion": "calibracion",
+      "id": "P11",
+      "tipo": "documental",
+      "respondible": true,
+      "fragmento_esperado": "D03-S1",
+      "top": [
+        "D08-S1",
+        "D03-S1",
+        "D02-S1",
+        "D03-S2"
+      ],
+      "rango": 2,
+      "abstenida": true,
+      "motivo": "sin_evidencia",
+      "cita": null,
+      "cita_correcta": null,
+      "cita_invalida": null,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "extractivo"
+    },
+    {
+      "seccion": "calibracion",
+      "id": "P12",
+      "tipo": "documental",
+      "respondible": true,
+      "fragmento_esperado": "D10-S2",
+      "top": [
+        "D03-S1",
+        "D10-S1",
+        "D09-S1",
+        "D11-S1"
+      ],
+      "rango": null,
+      "abstenida": true,
+      "motivo": "sin_evidencia",
+      "cita": null,
+      "cita_correcta": null,
+      "cita_invalida": null,
+      "no_soportados": [],
+      "sin_evidencia": false,
+      "proveedor": "local",
+      "modelo": "extractivo"
+    }
+  ]
+}

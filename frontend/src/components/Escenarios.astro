@@ -1,0 +1,15 @@
+---
+// Los tres escenarios del Demo Day como acciones compactas. Las preguntas viven en src/lib/ui.ts (casos 1.2,
+// 2.1 y 3.1 de PRUEBAS.md) y se envían en modo Evidencia.
+const escenarios = [
+  { id: "1", texto: "1 · Comprender y responder" },
+  { id: "2", texto: "2 · De la respuesta a la acción" },
+  { id: "3", texto: "3 · Reconocer los límites" },
+];
+---
+<div class="escenarios" role="group" aria-labelledby="t-escenarios">
+  <p id="t-escenarios" class="escenarios-titulo">Escenarios del Demo Day</p>
+  {escenarios.map((e) => (
+    <button type="button" class="chip chip-escenario" data-escenario={e.id}>{e.texto}</button>
+  ))}
+</div>

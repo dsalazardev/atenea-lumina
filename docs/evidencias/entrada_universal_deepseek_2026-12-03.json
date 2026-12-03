@@ -1,0 +1,253 @@
+{
+  "fecha_utc": "2026-12-03T10:24:22+00:00",
+  "etiqueta": "auto, remoto habilitado, ATENEA_LOCAL_PRESUPUESTO_TOKENS=100 para forzar DeepSeek",
+  "servidor": "127.0.0.1:8001 (prueba; no es el 8000 de la demo)",
+  "health": {
+    "router": "auto",
+    "local": {
+      "estado": "ok",
+      "modelo": "qwen2.5-0.5b-instruct-q8_0",
+      "latencia_ms": 1
+    },
+    "remoto": {
+      "estado": "ok",
+      "configurado": true,
+      "habilitado": true,
+      "modelo": "deepseek-v4.1-flash",
+      "ultimo_error": null
+    }
+  },
+  "casos": [
+    {
+      "mensaje": "¿Qué es la fotosíntesis?",
+      "modo_enviado": "auto",
+      "http": 200,
+      "ms_cliente": 4274,
+      "intencion": "abierto",
+      "modo": "auto",
+      "proveedor": "remoto",
+      "modelo": "deepseek-v4.1-flash",
+      "desenlace": "remoto_ok",
+      "motivo_proveedor": "presupuesto_excedido",
+      "fallback": false,
+      "sin_evidencia": true,
+      "abstenida": false,
+      "motivo_abstencion": null,
+      "latencia_ms": 4224,
+      "citas": [],
+      "n_fuentes": 0,
+      "respuesta_inicio": "La fotosíntesis es el proceso mediante el cual plantas, algas y algunas bacterias transforman la energía de la luz en energía química. A grandes rasgos, utiliza",
+      "traza": {
+        "recuperaciones": 0,
+        "inferencias": [
+          {
+            "proveedor": "remoto",
+            "modelo": "deepseek-v4.1-flash",
+            "motivo": "presupuesto_excedido",
+            "error_codigo": null
+          }
+        ],
+        "pasos": [
+          "validar",
+          "enrutar",
+          "clasificar",
+          "router",
+          "generar_abierto_remoto",
+          "desenlace"
+        ],
+        "desenlace": "remoto_ok | fallback=false | sin_evidencia=true | motivo=presupuesto_excedido"
+      }
+    },
+    {
+      "mensaje": "¿Cuál es la capital de Francia?",
+      "modo_enviado": "auto",
+      "http": 200,
+      "ms_cliente": 1868,
+      "intencion": "abierto",
+      "modo": "auto",
+      "proveedor": "remoto",
+      "modelo": "deepseek-v4.1-flash",
+      "desenlace": "remoto_ok",
+      "motivo_proveedor": "presupuesto_excedido",
+      "fallback": false,
+      "sin_evidencia": true,
+      "abstenida": false,
+      "motivo_abstencion": null,
+      "latencia_ms": 1849,
+      "citas": [],
+      "n_fuentes": 0,
+      "respuesta_inicio": "La capital de Francia es París. Es la ciudad más poblada del país y su centro político, cultural y económico.",
+      "traza": {
+        "recuperaciones": 0,
+        "inferencias": [
+          {
+            "proveedor": "remoto",
+            "modelo": "deepseek-v4.1-flash",
+            "motivo": "presupuesto_excedido",
+            "error_codigo": null
+          }
+        ],
+        "pasos": [
+          "validar",
+          "enrutar",
+          "clasificar",
+          "router",
+          "generar_abierto_remoto",
+          "desenlace"
+        ],
+        "desenlace": "remoto_ok | fallback=false | sin_evidencia=true | motivo=presupuesto_excedido"
+      }
+    },
+    {
+      "mensaje": "Holaaa",
+      "modo_enviado": "auto",
+      "http": 200,
+      "ms_cliente": 37,
+      "intencion": "saludo",
+      "modo": "auto",
+      "proveedor": "reglas",
+      "modelo": "conversacional",
+      "desenlace": "reglas",
+      "motivo_proveedor": null,
+      "fallback": false,
+      "sin_evidencia": false,
+      "abstenida": false,
+      "motivo_abstencion": null,
+      "latencia_ms": 5,
+      "citas": [],
+      "n_fuentes": 0,
+      "respuesta_inicio": "Hola, soy ATENEA, el asistente de orientación académica del Instituto Universitario Horizonte. Puedo responder preguntas sobre los documentos institucionales, s",
+      "traza": {
+        "recuperaciones": 0,
+        "inferencias": [],
+        "pasos": [
+          "validar",
+          "enrutar",
+          "conversar",
+          "desenlace"
+        ],
+        "desenlace": "reglas | fallback=false | sin_evidencia=false"
+      }
+    },
+    {
+      "mensaje": "¿Cuánto tarda la emisión de un certificado de estudios?",
+      "modo_enviado": "auto",
+      "http": 200,
+      "ms_cliente": 2946,
+      "intencion": "consulta_documental",
+      "modo": "auto",
+      "proveedor": "local",
+      "modelo": "qwen2.5-0.5b-instruct-q8_0",
+      "desenlace": "rag_cita",
+      "motivo_proveedor": null,
+      "fallback": false,
+      "sin_evidencia": false,
+      "abstenida": false,
+      "motivo_abstencion": null,
+      "latencia_ms": 2932,
+      "citas": [
+        "D09/D09-S2"
+      ],
+      "n_fuentes": 4,
+      "respuesta_inicio": "El certificado de estudios se emite en cinco días hábiles y se entrega en formato digital con código de verificación.",
+      "traza": {
+        "recuperaciones": 4,
+        "inferencias": [
+          {
+            "proveedor": "local",
+            "modelo": "qwen2.5-0.5b-instruct-q8_0",
+            "motivo": "regla_local",
+            "error_codigo": null
+          }
+        ],
+        "pasos": [
+          "validar",
+          "enrutar",
+          "clasificar",
+          "recuperar",
+          "gate",
+          "verificar_cita",
+          "generar",
+          "filtro_salida",
+          "citar",
+          "desenlace"
+        ],
+        "desenlace": "rag_cita | fallback=false | sin_evidencia=false"
+      }
+    },
+    {
+      "mensaje": "Me llamo Ana Pruebas Ficticia, ¿qué es un agujero negro?",
+      "modo_enviado": "auto",
+      "http": 200,
+      "ms_cliente": 3559,
+      "intencion": "abierto",
+      "modo": "auto",
+      "proveedor": "remoto",
+      "modelo": "deepseek-v4.1-flash",
+      "desenlace": "remoto_ok",
+      "motivo_proveedor": "presupuesto_excedido",
+      "fallback": false,
+      "sin_evidencia": true,
+      "abstenida": false,
+      "motivo_abstencion": null,
+      "latencia_ms": 3541,
+      "citas": [],
+      "n_fuentes": 0,
+      "respuesta_inicio": "Un agujero negro es una región del espacio donde la gravedad es tan intensa que ni la luz puede escapar de ella, formada a partir del colapso de materia muy con",
+      "traza": {
+        "recuperaciones": 0,
+        "inferencias": [
+          {
+            "proveedor": "remoto",
+            "modelo": "deepseek-v4.1-flash",
+            "motivo": "presupuesto_excedido",
+            "error_codigo": null
+          }
+        ],
+        "pasos": [
+          "validar",
+          "enrutar",
+          "clasificar",
+          "router",
+          "generar_abierto_remoto",
+          "desenlace"
+        ],
+        "desenlace": "remoto_ok | fallback=false | sin_evidencia=true | motivo=presupuesto_excedido"
+      }
+    },
+    {
+      "mensaje": "¿Cuál es la capital de Francia?",
+      "modo_enviado": "evidencia",
+      "http": 200,
+      "ms_cliente": 12,
+      "intencion": "consulta_documental",
+      "modo": "evidencia",
+      "proveedor": "local",
+      "modelo": "extractivo",
+      "desenlace": "abstencion",
+      "motivo_proveedor": null,
+      "fallback": false,
+      "sin_evidencia": false,
+      "abstenida": true,
+      "motivo_abstencion": "sin_evidencia",
+      "latencia_ms": 3,
+      "citas": [],
+      "n_fuentes": 0,
+      "respuesta_inicio": "No puedo responder: no encuentro esa información en los documentos disponibles.",
+      "traza": {
+        "recuperaciones": 4,
+        "inferencias": [],
+        "pasos": [
+          "validar",
+          "enrutar",
+          "recuperar",
+          "gate_capa_a",
+          "abstenerse",
+          "desenlace"
+        ],
+        "desenlace": "abstencion | fallback=false | sin_evidencia=false"
+      }
+    }
+  ],
+  "nota": "Sin cabeceras, URL del remoto ni clave. Texto de respuesta truncado a 160 caracteres."
+}

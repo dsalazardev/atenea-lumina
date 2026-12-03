@@ -1,0 +1,75 @@
+# Entorno y secretos
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Node y Astro
+node_modules/
+frontend/node_modules/
+frontend/.astro/
+frontend/.vite/
+.vite/
+.astro/
+
+# No se ignora frontend/dist: FastAPI lo sirve en la demo sin internet.
+# Si prefieres generarlo en cada build, descomenta la linea siguiente.
+# frontend/dist/
+
+# Base de datos y archivos generados
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+*.log
+logs/
+*.log.*
+*.tmp
+*.temp
+~$*
+.cache/
+tmp/
+
+# Modelos locales pesados
+*.gguf
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# Respaldos y parches
+*.orig
+*.rej
+*.zip
+
+# No se ignoran:
+# - docs/evidencias/ (evidencia real del proyecto)
+# - openspec/ (specs y changes)
+# - backend/data/corpus.json y backend/data/evaluacion.json
+# - frontend/dist/ (build servido por FastAPI)

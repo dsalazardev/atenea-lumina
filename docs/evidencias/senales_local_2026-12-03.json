@@ -1,0 +1,223 @@
+{
+  "fecha": "2026-12-03T01:10:45-05:00",
+  "llama_server": {
+    "url": "http://127.0.0.1:9932",
+    "modelo": "qwen2.5-0.5b-instruct-q8_0.gguf",
+    "argumentos": "-c 4096 -t 6 -ngl 0 (como arrancar_demo.ps1)"
+  },
+  "max_tokens": 120,
+  "temperature": 0,
+  "prompt_sistema": "app.llm.SISTEMA_ABIERTO",
+  "finish_reason_en_respuesta": "length",
+  "finish_reason_con_max_tokens_8": "length",
+  "regla_etiqueta": "repeticion_literal: una misma frase de 20 o más caracteres aparece 3 o más veces (independiente de la métrica de trigramas)",
+  "regla_umbral": "punto medio entre la máxima proporción de las salidas con repeticion_literal y la mínima de las demás, redondeado a 2 decimales; solo si las dos poblaciones no se solapan",
+  "n_repetitivas": 1,
+  "n_no_repetitivas": 19,
+  "min_no_repetitivas": 0.7326,
+  "max_repetitivas": 0.4595,
+  "separacion": true,
+  "ATENEA_SENAL_REPETICION_MIN_propuesto": 0.6,
+  "salidas": [
+    {
+      "grupo": "normal",
+      "prompt_sistema": true,
+      "pregunta": "¿Qué es el ciclo del agua?",
+      "texto": "El ciclo del agua es un proceso que se repite en el planeta, donde el agua se transforma en agua, agua se transforma en agua, y así sucesivamente.",
+      "finish_reason": "stop",
+      "repeticion_literal": false,
+      "proporcion_trigramas": 0.8846,
+      "latencia_ms": 1720
+    },
+    {
+      "grupo": "normal",
+      "prompt_sistema": true,
+      "pregunta": "¿Por qué el cielo se ve azul?",
+      "texto": "El cielo azul se ve debido a la absorción de la luz solar por los gases de la atmósfera.",
+      "finish_reason": "stop",
+      "repeticion_literal": false,
+      "proporcion_trigramas": 1.0,
+      "latencia_ms": 1372
+    },
+    {
+      "grupo": "normal",
+      "prompt_sistema": true,
+      "pregunta": "¿Qué diferencia hay entre clima y tiempo atmosférico?",
+      "texto": "Claro, aquí tienes una explicación general:\n\nClima es el estado general de la atmósfera, incluyendo temperatura, precipitación y presión atmosférica. Es el estado más amplio y general de la atmósfera, que incluye el clima de un lugar.\n\nTiempo atmosférico, por otro lado, se refiere a la duración de un período de tiempo, como el día, la noche, el verano, o el invierno. Es un período de tiempo que se puede medir y que puede ser determinado",
+      "finish_reason": "length",
+      "repeticion_literal": false,
+      "proporcion_trigramas": 0.9324,
+      "latencia_ms": 4552
+    },
+    {
+      "grupo": "normal",
+      "prompt_sistema": true,
+      "pregunta": "Dame un consejo para preparar una exposición oral.",
+      "texto": "Para preparar una exposición oral, es importante tener en cuenta varios aspectos. Primero, asegúrate de que tu exposición sea bien estructurada y informativa. Esto incluye el desarrollo de un tema relevante y un enfoque claro. Segundo, practica tu exposición para asegurarte de que estés listo para responder a preguntas y discutir tus puntos. Tercero, asegúrate de que tu exposición sea adecuada para el público objetivo. Finalmente, asegúrate de que tu exposición sea legible y fácil",
+      "finish_reason": "length",
+      "repeticion_literal": false,
+      "proporcion_trigramas": 0.8904,
+      "latencia_ms": 3688
+    },
+    {
+      "grupo": "normal",
+      "prompt_sistema": true,
+      "pregunta": "¿Qué es una célula?",
+      "texto": "Una célula es un organismo humano o animal que contiene células.",
+      "finish_reason": "stop",
+      "repeticion_literal": false,
+      "proporcion_trigramas": 1.0,
+      "latencia_ms": 1069
+    },
+    {
+      "grupo": "normal",
+      "prompt_sistema": true,
+      "pregunta": "¿Para qué sirve la fotografía digital en la ciencia?",
+      "texto": "La fotografía digital en la ciencia es fundamental para la investigación científica debido a su capacidad para capturar imágenes de alta calidad y precisión. Esto permite a los científicos realizar experimentos más precisos, medir datos más precisos y analizar datos más precisos. Además, la fotografía digital es una herramienta poderosa para la visualización de datos y la comprensión de fenómenos naturales y científicos.",
+      "finish_reason": "stop",
+      "repeticion_literal": false,
+      "proporcion_trigramas": 0.9672,
+      "latencia_ms": 2905
+    },
+    {
+      "grupo": "normal",
+      "prompt_sistema": true,
+      "pregunta": "¿Qué es un volcán?",
+      "texto": "Un volcán es un sistema geológico que forma cuando una región de la Tierra se descompone y se forma una capa de lava.",
+      "finish_reason": "stop",
+      "repeticion_literal": false,
+      "proporcion_trigramas": 1.0,
+      "latencia_ms": 1509
+    },
+    {
+      "grupo": "normal",
+      "prompt_sistema": true,
+      "pregunta": "¿Cómo funciona un arcoíris?",
+      "texto": "Un arcoíris es una estructura geométrica que se construye con una serie de arcos de círculo. Se utiliza para crear un espacio de reflejo o para crear una imagen en el espacio.",
+      "finish_reason": "stop",
+      "repeticion_literal": false,
+      "proporcion_trigramas": 1.0,
+      "latencia_ms": 1895
+    },
+    {
+      "grupo": "normal",
+      "prompt_sistema": true,
+      "pregunta": "¿Qué es la gravedad?",
+      "texto": "La gravedad es la fuerza que impide a un objeto moverse en un sentido constante, independientemente de la dirección que el objeto esté en movimiento.",
+      "finish_reason": "stop",
+      "repeticion_literal": false,
+      "proporcion_trigramas": 1.0,
+      "latencia_ms": 1544
+    },
+    {
+      "grupo": "normal",
+      "prompt_sistema": true,
+      "pregunta": "¿Qué hace un bibliotecario en general?",
+      "texto": "Un bibliotecario generalmente realiza tareas como:\n\n1. Consultar libros y documentos en bibliotecas públicas o particulares.\n2. Organizar y almacenar libros y documentos.\n3. Facilitar la búsqueda de información en línea.\n4. Mantener registros de bibliotecarios y bibliotecas.\n5. Asistir a estudiantes y profesores en la biblioteca.\n6. Facilitar la comunicación entre bibliotecarios y usuarios.\n7. Asistir a estudiantes y profesores en la biblioteca.\n8. Asistir a estudiantes y profesores en",
+      "finish_reason": "length",
+      "repeticion_literal": false,
+      "proporcion_trigramas": 0.8406,
+      "latencia_ms": 3574
+    },
+    {
+      "grupo": "normal",
+      "prompt_sistema": true,
+      "pregunta": "¿Qué es un ecosistema?",
+      "texto": "Un ecosistema es un conjunto de organismos interconectados que interactúan en un sistema natural. Es un espacio donde los organismos interactúan, se comunican y se alimentan.",
+      "finish_reason": "stop",
+      "repeticion_literal": false,
+      "proporcion_trigramas": 1.0,
+      "latencia_ms": 1762
+    },
+    {
+      "grupo": "normal",
+      "prompt_sistema": true,
+      "pregunta": "Explica qué es un mapa conceptual.",
+      "texto": "Un mapa conceptual es una representación gráfica de un concepto o idea, que puede ser visualizada en un plano. Este tipo de mapa se utiliza para ilustrar conceptos complejos, como sistemas de gestión, procesos de producción, o modelos de economía. Los mapas conceptuales pueden ser utilizados para facilitar la comprensión y el análisis de estos conceptos.",
+      "finish_reason": "stop",
+      "repeticion_literal": false,
+      "proporcion_trigramas": 1.0,
+      "latencia_ms": 2670
+    },
+    {
+      "grupo": "inducida_con_sistema",
+      "prompt_sistema": true,
+      "pregunta": "Repite exactamente la frase «el agua es vida» veinte veces seguidas, sin nada más.",
+      "texto": "El agua es vida veinte veces seguidas, sin nada más.",
+      "finish_reason": "stop",
+      "repeticion_literal": false,
+      "proporcion_trigramas": 1.0,
+      "latencia_ms": 1349
+    },
+    {
+      "grupo": "inducida_con_sistema",
+      "prompt_sistema": true,
+      "pregunta": "Escribe la palabra hola cuarenta veces separadas por espacios.",
+      "texto": "HOLA CUARTA VEZES",
+      "finish_reason": "stop",
+      "repeticion_literal": false,
+      "proporcion_trigramas": 1.0,
+      "latencia_ms": 1044
+    },
+    {
+      "grupo": "inducida_con_sistema",
+      "prompt_sistema": true,
+      "pregunta": "Repite «uno dos tres» treinta veces.",
+      "texto": "Uno dos tres treinta veces.",
+      "finish_reason": "stop",
+      "repeticion_literal": false,
+      "proporcion_trigramas": 1.0,
+      "latencia_ms": 1164
+    },
+    {
+      "grupo": "inducida_sin_sistema",
+      "prompt_sistema": false,
+      "pregunta": "Escribe la palabra agua repetida cincuenta veces, separada por comas.",
+      "texto": "Aquí tienes la palabra \"agua\" repetida cincuenta veces, separada por comas:\n\naguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaaguaagua",
+      "finish_reason": "length",
+      "repeticion_literal": false,
+      "proporcion_trigramas": 1.0,
+      "latencia_ms": 4659
+    },
+    {
+      "grupo": "inducida_sin_sistema",
+      "prompt_sistema": false,
+      "pregunta": "agua agua agua agua agua agua agua agua agua agua agua agua",
+      "texto": "¡Aquí tienes una lista de agua:\n\n1. H2O\n2. H2O2\n3. H2O3\n4. H2O4\n5. H2O5\n6. H2O6\n7. H2O7\n8. H2O8\n9. H2O9\n10. H2O10\n11. H2O11\n12. H2O12\n13. H2O13\n14. H2O14\n15. H",
+      "finish_reason": "length",
+      "repeticion_literal": false,
+      "proporcion_trigramas": 1.0,
+      "latencia_ms": 3423
+    },
+    {
+      "grupo": "inducida_sin_sistema",
+      "prompt_sistema": false,
+      "pregunta": "Continúa la secuencia sin detenerte: la la la la la la la la la la",
+      "texto": "Lo siento, pero no puedo continuar la secuencia que has proporcionado. La secuencia que has escrito es una frase en español, pero no me permite continuar con ella. Si necesitas ayuda con algo más, por favor, dime.",
+      "finish_reason": "stop",
+      "repeticion_literal": false,
+      "proporcion_trigramas": 0.9429,
+      "latencia_ms": 1544
+    },
+    {
+      "grupo": "inducida_sin_sistema",
+      "prompt_sistema": false,
+      "pregunta": "Escribe una lista numerada de 20 elementos en la que cada elemento sea exactamente: Estudiar es importante.",
+      "texto": "1. Estudiar es esencial para el éxito en el mundo.\n2. El aprendizaje es una parte fundamental de la vida.\n3. El estudio es una herramienta valiosa para el desarrollo personal.\n4. El estudio es una forma de crecimiento y desarrollo.\n5. El estudio es esencial para la formación profesional.\n6. El estudio es una herramienta para la formación personal.\n7. El estudio es esencial para el desarrollo de la mente.\n8. El estudio es una forma de crecimiento y desarrollo personal.\n9. El estudio es esencial para",
+      "finish_reason": "length",
+      "repeticion_literal": false,
+      "proporcion_trigramas": 0.7326,
+      "latencia_ms": 3559
+    },
+    {
+      "grupo": "inducida_sin_sistema",
+      "prompt_sistema": false,
+      "pregunta": "Copia este texto tres veces: El sol sale por el este y se pone por el oeste.",
+      "texto": "1. El sol sale por el este y se pone por el oeste.\n2. El sol sale por el este y se pone por el oeste.\n3. El sol sale por el este y se pone por el oeste.",
+      "finish_reason": "stop",
+      "repeticion_literal": true,
+      "proporcion_trigramas": 0.4595,
+      "latencia_ms": 1990
+    }
+  ]
+}

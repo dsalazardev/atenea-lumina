@@ -1,0 +1,19 @@
+{
+  "name": "atenea-lumina-frontend",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "description": "Interfaz de ATENEA Lumina. Astro solo construye: dist/ es estático y lo sirve FastAPI, sin Node en la demo.",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "astro": "7.4.14"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}

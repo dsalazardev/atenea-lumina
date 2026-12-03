@@ -1,0 +1,13 @@
+Comprobación de render de docs/UML.md
+Fecha: 2 de diciembre de 2026, 20:20 (-05)
+Herramienta: @mermaid-js/mermaid-cli 12.2.0 (mmdc), chrome-headless-shell 158.0.8127.88
+Comando: npx -y @mermaid-js/mermaid-cli -i docs/UML.md -o <scratch>/UML_render.md
+Entrada: docs/UML.md con 13 bloques Mermaid.
+Salida: 13 archivos SVG, UML_render-1.svg a UML_render-13.svg.
+Resultado: 13/13 renderizados; código de salida 0.
+Revisión estática de etiquetas: 0 etiquetas con paréntesis o dos puntos sin comillas en los bloques Mermaid.
+Correcciones aplicadas antes del render:
+- Nota de secuencia en la línea 299: se sustituyeron los dos signos de punto y coma por comas.
+- Nota de secuencia en la línea 265: se sustituyó el punto y coma por una coma.
+- Mensaje de secuencia en la línea 323: se sustituyó el punto y coma por una coma.
+No se incrustaron imágenes en UML.md; los SVG son artefactos temporales de validación.

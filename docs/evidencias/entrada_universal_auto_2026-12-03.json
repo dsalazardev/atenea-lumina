@@ -1,0 +1,499 @@
+{
+  "fecha_utc": "2026-12-03T10:22:48+00:00",
+  "etiqueta": "auto, remoto habilitado, sin presupuesto",
+  "servidor": "127.0.0.1:8001 (prueba; no es el 8000 de la demo)",
+  "health": {
+    "router": "auto",
+    "local": {
+      "estado": "ok",
+      "modelo": "qwen2.5-0.5b-instruct-q8_0",
+      "latencia_ms": 21
+    },
+    "remoto": {
+      "estado": "ok",
+      "configurado": true,
+      "habilitado": true,
+      "modelo": "deepseek-v4.1-flash",
+      "ultimo_error": null
+    }
+  },
+  "casos": [
+    {
+      "mensaje": "Holaaa",
+      "modo_enviado": "auto",
+      "http": 200,
+      "ms_cliente": 68,
+      "intencion": "saludo",
+      "modo": "auto",
+      "proveedor": "reglas",
+      "modelo": "conversacional",
+      "desenlace": "reglas",
+      "motivo_proveedor": null,
+      "fallback": false,
+      "sin_evidencia": false,
+      "abstenida": false,
+      "motivo_abstencion": null,
+      "latencia_ms": 3,
+      "citas": [],
+      "n_fuentes": 0,
+      "respuesta_inicio": "Hola, soy ATENEA, el asistente de orientación académica del Instituto Universitario Horizonte. Puedo responder preguntas sobre los documentos institucionales, s",
+      "traza": {
+        "recuperaciones": 0,
+        "inferencias": [],
+        "pasos": [
+          "validar",
+          "enrutar",
+          "conversar",
+          "desenlace"
+        ],
+        "desenlace": "reglas | fallback=false | sin_evidencia=false"
+      }
+    },
+    {
+      "mensaje": "Holi",
+      "modo_enviado": "auto",
+      "http": 200,
+      "ms_cliente": 32,
+      "intencion": "saludo",
+      "modo": "auto",
+      "proveedor": "reglas",
+      "modelo": "conversacional",
+      "desenlace": "reglas",
+      "motivo_proveedor": null,
+      "fallback": false,
+      "sin_evidencia": false,
+      "abstenida": false,
+      "motivo_abstencion": null,
+      "latencia_ms": 2,
+      "citas": [],
+      "n_fuentes": 0,
+      "respuesta_inicio": "Hola, soy ATENEA, el asistente de orientación académica del Instituto Universitario Horizonte. Puedo responder preguntas sobre los documentos institucionales, s",
+      "traza": {
+        "recuperaciones": 0,
+        "inferencias": [],
+        "pasos": [
+          "validar",
+          "enrutar",
+          "conversar",
+          "desenlace"
+        ],
+        "desenlace": "reglas | fallback=false | sin_evidencia=false"
+      }
+    },
+    {
+      "mensaje": "Buenasss",
+      "modo_enviado": "auto",
+      "http": 200,
+      "ms_cliente": 22,
+      "intencion": "saludo",
+      "modo": "auto",
+      "proveedor": "reglas",
+      "modelo": "conversacional",
+      "desenlace": "reglas",
+      "motivo_proveedor": null,
+      "fallback": false,
+      "sin_evidencia": false,
+      "abstenida": false,
+      "motivo_abstencion": null,
+      "latencia_ms": 2,
+      "citas": [],
+      "n_fuentes": 0,
+      "respuesta_inicio": "Hola, soy ATENEA, el asistente de orientación académica del Instituto Universitario Horizonte. Puedo responder preguntas sobre los documentos institucionales, s",
+      "traza": {
+        "recuperaciones": 0,
+        "inferencias": [],
+        "pasos": [
+          "validar",
+          "enrutar",
+          "conversar",
+          "desenlace"
+        ],
+        "desenlace": "reglas | fallback=false | sin_evidencia=false"
+      }
+    },
+    {
+      "mensaje": "Hola",
+      "modo_enviado": "auto",
+      "http": 200,
+      "ms_cliente": 23,
+      "intencion": "saludo",
+      "modo": "auto",
+      "proveedor": "reglas",
+      "modelo": "conversacional",
+      "desenlace": "reglas",
+      "motivo_proveedor": null,
+      "fallback": false,
+      "sin_evidencia": false,
+      "abstenida": false,
+      "motivo_abstencion": null,
+      "latencia_ms": 2,
+      "citas": [],
+      "n_fuentes": 0,
+      "respuesta_inicio": "Hola, soy ATENEA, el asistente de orientación académica del Instituto Universitario Horizonte. Puedo responder preguntas sobre los documentos institucionales, s",
+      "traza": {
+        "recuperaciones": 0,
+        "inferencias": [],
+        "pasos": [
+          "validar",
+          "enrutar",
+          "conversar",
+          "desenlace"
+        ],
+        "desenlace": "reglas | fallback=false | sin_evidencia=false"
+      }
+    },
+    {
+      "mensaje": "¿Qué puedo preguntar?",
+      "modo_enviado": "auto",
+      "http": 200,
+      "ms_cliente": 23,
+      "intencion": "sugerencias",
+      "modo": "auto",
+      "proveedor": "reglas",
+      "modelo": "sugerencias",
+      "desenlace": "reglas",
+      "motivo_proveedor": null,
+      "fallback": false,
+      "sin_evidencia": false,
+      "abstenida": false,
+      "motivo_abstencion": null,
+      "latencia_ms": 1,
+      "citas": [],
+      "n_fuentes": 0,
+      "respuesta_inicio": "Puedo responder preguntas sobre los 12 documentos del Instituto (calendario, biblioteca, portal, inscripción, homologación, certificados). Por ejemplo:\n- ¿Qué d",
+      "traza": {
+        "recuperaciones": 0,
+        "inferencias": [],
+        "pasos": [
+          "validar",
+          "enrutar",
+          "sugerencias",
+          "desenlace"
+        ],
+        "desenlace": "reglas | fallback=false | sin_evidencia=false"
+      }
+    },
+    {
+      "mensaje": "asdf",
+      "modo_enviado": "auto",
+      "http": 200,
+      "ms_cliente": 34,
+      "intencion": "aclaracion",
+      "modo": "auto",
+      "proveedor": "reglas",
+      "modelo": "reglas",
+      "desenlace": "reglas",
+      "motivo_proveedor": null,
+      "fallback": false,
+      "sin_evidencia": false,
+      "abstenida": false,
+      "motivo_abstencion": null,
+      "latencia_ms": 2,
+      "citas": [],
+      "n_fuentes": 0,
+      "respuesta_inicio": "No entendí tu mensaje. Puedes preguntarme por trámites, plazos o servicios del Instituto, escribir «¿Qué puedo preguntar?» para ver ejemplos o hacer una pregunt",
+      "traza": {
+        "recuperaciones": 0,
+        "inferencias": [],
+        "pasos": [
+          "validar",
+          "enrutar",
+          "aclaracion",
+          "desenlace"
+        ],
+        "desenlace": "reglas | fallback=false | sin_evidencia=false"
+      }
+    },
+    {
+      "mensaje": "¿Cuál es la capital de Francia?",
+      "modo_enviado": "auto",
+      "http": 200,
+      "ms_cliente": 983,
+      "intencion": "abierto",
+      "modo": "auto",
+      "proveedor": "local",
+      "modelo": "qwen2.5-0.5b-instruct-q8_0",
+      "desenlace": "local_ok",
+      "motivo_proveedor": "presupuesto_no_configurado",
+      "fallback": false,
+      "sin_evidencia": true,
+      "abstenida": false,
+      "motivo_abstencion": null,
+      "latencia_ms": 962,
+      "citas": [],
+      "n_fuentes": 0,
+      "respuesta_inicio": "La capital de Francia es París.",
+      "traza": {
+        "recuperaciones": 0,
+        "inferencias": [
+          {
+            "proveedor": "local",
+            "modelo": "qwen2.5-0.5b-instruct-q8_0",
+            "motivo": "presupuesto_no_configurado",
+            "error_codigo": null
+          }
+        ],
+        "pasos": [
+          "validar",
+          "enrutar",
+          "clasificar",
+          "router",
+          "generar_abierto",
+          "desenlace"
+        ],
+        "desenlace": "local_ok | fallback=false | sin_evidencia=true | motivo=presupuesto_no_configurado"
+      }
+    },
+    {
+      "mensaje": "¿Cuánto cuesta homologar?",
+      "modo_enviado": "auto",
+      "http": 200,
+      "ms_cliente": 16,
+      "intencion": "consulta_documental",
+      "modo": "auto",
+      "proveedor": "local",
+      "modelo": "extractivo",
+      "desenlace": "abstencion",
+      "motivo_proveedor": null,
+      "fallback": false,
+      "sin_evidencia": false,
+      "abstenida": true,
+      "motivo_abstencion": "sin_evidencia",
+      "latencia_ms": 4,
+      "citas": [],
+      "n_fuentes": 0,
+      "respuesta_inicio": "No puedo responder: no encuentro esa información en los documentos disponibles.",
+      "traza": {
+        "recuperaciones": 4,
+        "inferencias": [],
+        "pasos": [
+          "validar",
+          "enrutar",
+          "clasificar",
+          "recuperar",
+          "gate_capa_a",
+          "abstenerse",
+          "desenlace"
+        ],
+        "desenlace": "abstencion | fallback=false | sin_evidencia=false"
+      }
+    },
+    {
+      "mensaje": "hola, ¿cuánto cuesta homologar?",
+      "modo_enviado": "auto",
+      "http": 200,
+      "ms_cliente": 14,
+      "intencion": "consulta_documental",
+      "modo": "auto",
+      "proveedor": "local",
+      "modelo": "extractivo",
+      "desenlace": "abstencion",
+      "motivo_proveedor": null,
+      "fallback": false,
+      "sin_evidencia": false,
+      "abstenida": true,
+      "motivo_abstencion": "sin_evidencia",
+      "latencia_ms": 4,
+      "citas": [],
+      "n_fuentes": 0,
+      "respuesta_inicio": "No puedo responder: no encuentro esa información en los documentos disponibles.",
+      "traza": {
+        "recuperaciones": 4,
+        "inferencias": [],
+        "pasos": [
+          "validar",
+          "enrutar",
+          "clasificar",
+          "recuperar",
+          "gate_capa_a",
+          "abstenerse",
+          "desenlace"
+        ],
+        "desenlace": "abstencion | fallback=false | sin_evidencia=false"
+      }
+    },
+    {
+      "mensaje": "Búscalo en internet",
+      "modo_enviado": "auto",
+      "http": 200,
+      "ms_cliente": 14,
+      "intencion": "limite",
+      "modo": "auto",
+      "proveedor": "reglas",
+      "modelo": "reglas",
+      "desenlace": "limite",
+      "motivo_proveedor": null,
+      "fallback": false,
+      "sin_evidencia": false,
+      "abstenida": true,
+      "motivo_abstencion": "sin_busqueda_web",
+      "latencia_ms": 3,
+      "citas": [],
+      "n_fuentes": 0,
+      "respuesta_inicio": "No puedo buscar en internet: solo consulto los documentos locales del Instituto y, para preguntas generales, un modelo de lenguaje sin acceso a la web.",
+      "traza": {
+        "recuperaciones": 0,
+        "inferencias": [],
+        "pasos": [
+          "validar",
+          "enrutar",
+          "limite",
+          "desenlace"
+        ],
+        "desenlace": "limite | fallback=false | sin_evidencia=false"
+      }
+    },
+    {
+      "mensaje": "¿Cuánto tarda la emisión de un certificado de estudios?",
+      "modo_enviado": "auto",
+      "http": 200,
+      "ms_cliente": 1428,
+      "intencion": "consulta_documental",
+      "modo": "auto",
+      "proveedor": "local",
+      "modelo": "qwen2.5-0.5b-instruct-q8_0",
+      "desenlace": "rag_cita",
+      "motivo_proveedor": null,
+      "fallback": false,
+      "sin_evidencia": false,
+      "abstenida": false,
+      "motivo_abstencion": null,
+      "latencia_ms": 1409,
+      "citas": [
+        "D09/D09-S2"
+      ],
+      "n_fuentes": 4,
+      "respuesta_inicio": "El certificado de estudios se emite en cinco días hábiles y se entrega en formato digital con código de verificación.",
+      "traza": {
+        "recuperaciones": 4,
+        "inferencias": [
+          {
+            "proveedor": "local",
+            "modelo": "qwen2.5-0.5b-instruct-q8_0",
+            "motivo": "regla_local",
+            "error_codigo": null
+          }
+        ],
+        "pasos": [
+          "validar",
+          "enrutar",
+          "clasificar",
+          "recuperar",
+          "gate",
+          "verificar_cita",
+          "generar",
+          "filtro_salida",
+          "citar",
+          "desenlace"
+        ],
+        "desenlace": "rag_cita | fallback=false | sin_evidencia=false"
+      }
+    },
+    {
+      "mensaje": "¿Cuál es la capital de Francia?",
+      "modo_enviado": "evidencia",
+      "http": 200,
+      "ms_cliente": 14,
+      "intencion": "consulta_documental",
+      "modo": "evidencia",
+      "proveedor": "local",
+      "modelo": "extractivo",
+      "desenlace": "abstencion",
+      "motivo_proveedor": null,
+      "fallback": false,
+      "sin_evidencia": false,
+      "abstenida": true,
+      "motivo_abstencion": "sin_evidencia",
+      "latencia_ms": 4,
+      "citas": [],
+      "n_fuentes": 0,
+      "respuesta_inicio": "No puedo responder: no encuentro esa información en los documentos disponibles.",
+      "traza": {
+        "recuperaciones": 4,
+        "inferencias": [],
+        "pasos": [
+          "validar",
+          "enrutar",
+          "recuperar",
+          "gate_capa_a",
+          "abstenerse",
+          "desenlace"
+        ],
+        "desenlace": "abstencion | fallback=false | sin_evidencia=false"
+      }
+    },
+    {
+      "mensaje": "¿Qué es la fotosíntesis?",
+      "modo_enviado": "abierto",
+      "http": 200,
+      "ms_cliente": 3118,
+      "intencion": "abierto",
+      "modo": "abierto",
+      "proveedor": "local",
+      "modelo": "qwen2.5-0.5b-instruct-q8_0",
+      "desenlace": "local_ok",
+      "motivo_proveedor": "presupuesto_no_configurado",
+      "fallback": false,
+      "sin_evidencia": true,
+      "abstenida": false,
+      "motivo_abstencion": null,
+      "latencia_ms": 3097,
+      "citas": [],
+      "n_fuentes": 0,
+      "respuesta_inicio": "La fotosíntesis es el proceso en que los animales y los seres vivos absorben luz solar para producir energía.",
+      "traza": {
+        "recuperaciones": 0,
+        "inferencias": [
+          {
+            "proveedor": "local",
+            "modelo": "qwen2.5-0.5b-instruct-q8_0",
+            "motivo": "presupuesto_no_configurado",
+            "error_codigo": null
+          }
+        ],
+        "pasos": [
+          "validar",
+          "enrutar",
+          "clasificar",
+          "router",
+          "generar_abierto",
+          "desenlace"
+        ],
+        "desenlace": "local_ok | fallback=false | sin_evidencia=true | motivo=presupuesto_no_configurado"
+      }
+    },
+    {
+      "mensaje": "¿Cuál es el horario del gimnasio?",
+      "modo_enviado": "abierto",
+      "http": 200,
+      "ms_cliente": 15,
+      "intencion": "abierto",
+      "modo": "abierto",
+      "proveedor": "reglas",
+      "modelo": "reglas",
+      "desenlace": "limite",
+      "motivo_proveedor": null,
+      "fallback": false,
+      "sin_evidencia": false,
+      "abstenida": true,
+      "motivo_abstencion": "tema_institucional",
+      "latencia_ms": 4,
+      "citas": [],
+      "n_fuentes": 0,
+      "respuesta_inicio": "Esa pregunta es sobre el Instituto. En modo abierto no doy datos institucionales, porque podría inventarlos; usa el modo Auto o Evidencia para responderla con l",
+      "traza": {
+        "recuperaciones": 0,
+        "inferencias": [],
+        "pasos": [
+          "validar",
+          "enrutar",
+          "clasificar",
+          "limite",
+          "desenlace"
+        ],
+        "desenlace": "limite | fallback=false | sin_evidencia=false"
+      }
+    }
+  ],
+  "nota": "Sin cabeceras, URL del remoto ni clave. Texto de respuesta truncado a 160 caracteres."
+}

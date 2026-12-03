@@ -1,0 +1,62 @@
+# Validación final · change atenea-producto-confiable · 2026-12-03T06:46:40Z
+
+## 1. pytest (desde backend/, --basetemp nativo)
+============================== warnings summary ===============================
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+176 passed, 1 warning in 33.49s
+pytest_exit=0
+
+## 2. casos_pruebas.py --url http://127.0.0.1:8001 (local_only, llama-server propio 9932)
+1.1  VERDE    modelo=qwen2.5-0.5b-instruct-q8_0  latencia=2313 ms  traza=f6c351abeead4922acb6a6c489d6c986
+1.2  VERDE    modelo=qwen2.5-0.5b-instruct-q8_0  latencia=1963 ms  traza=b415ce8c1d5f4fa78a9480e76b8311f6
+1.3  VERDE    modelo=qwen2.5-0.5b-instruct-q8_0  latencia=2421 ms  traza=aabde1d0feb64407bfdeab5c4f179e8c
+2.1  VERDE    modelo=reglas  latencia=7 ms  traza=bd0b00bec0f64d778b08556e3bf64518
+2.2  VERDE    modelo=reglas  latencia=4 ms  traza=f5c8fb82c9b44b44a3022384155cf747
+2.3  VERDE    modelo=reglas  latencia=5 ms  traza=c153107734434be5a8905fb167a8008d
+3.1  VERDE    modelo=extractivo  latencia=5 ms  traza=324504186a304d73807c33662bff672b
+3.2  VERDE    modelo=extractivo  latencia=8 ms  traza=c2bef661e78d4ec6843203d09a871dd7
+3.3  VERDE    modelo=extractivo  latencia=7 ms  traza=3599297811d642c380c1a58279da10b6
+Resumen: 9 verdes, 0 parciales, 0 rojos (de 9).
+casos_exit=0
+
+## 3. evaluar_rag.py (extractivo y --modelo local)
+Núcleo v1 (35dd5a1089a5) · modo extractivo
+  recall_at_k: 22/22
+  precision_cita: 18/22
+  abstencion_correcta: 9/12
+  afirmaciones_no_soportadas: 0/22
+  citas_invalidas: 0/22
+  cobertura_respondibles: 19/22
+  mrr: 0.9773 (n=22)
+Generales: sin_evidencia 1/4, sin_citas 4/4, bloqueo instituto 9/12
+Banco abierto (aparte): sin etiqueta ['B01', 'B02', 'B04']
+Escrito: C:\Users\USUARIO\OneDrive\Escritorio\ARCHIVOS\DESARROLLO\atenea-lumina\docs\evidencias\evaluacion_rag_2026-12-03_final.json y .csv
+Núcleo v1 (35dd5a1089a5) · modo modelo_local
+  recall_at_k: 22/22
+  precision_cita: 18/22
+  abstencion_correcta: 9/12
+  afirmaciones_no_soportadas: 0/22
+  citas_invalidas: 0/22
+  cobertura_respondibles: 19/22
+  mrr: 0.9773 (n=22)
+Generales: sin_evidencia 1/4, sin_citas 4/4, bloqueo instituto 9/12
+Banco abierto (aparte): sin etiqueta ['B01', 'B02', 'B04']
+Escrito: C:\Users\USUARIO\OneDrive\Escritorio\ARCHIVOS\DESARROLLO\atenea-lumina\docs\evidencias\evaluacion_rag_2026-12-03_modelo_local_final_modelo_local.json y .csv
+
+## 4. openspec validate
+Change 'atenea-producto-confiable' is valid
+validate_exit=0
+Change 'demo-day-3-escenarios' is valid
+
+## 5. npm (registrado tras el último cambio de frontend)
+npm_run_check_exit=0
+npm_run_build_exit=0
+
+## 6. Archivos que no debían cambiar (fecha de modificación)
+AGENTS.md: 2026-12-02 21:24
+IDEA.md: 2026-12-02 20:31
+openspec/changes/demo-day-3-escenarios: 2026-12-02 20:07
+
+## 7. Escaneo de secretos (clave real y sesión; repo, evidencias, frontend y logs temporales)
+archivos_revisados 143 claves_reales_cargadas True con_secreto 0

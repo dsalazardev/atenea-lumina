@@ -1,0 +1,28 @@
+---
+// Cabecera del chat: avatar, nombre, estado del proveedor y documentos locales (GET /health cada 15 s, la cifra
+// viene de recuperacion.documentos), modo activo y botón de nueva conversación (solo limpia la vista).
+---
+<header class="cabecera">
+  <span class="avatar" aria-hidden="true">
+    <svg viewBox="0 0 32 32" width="22" height="22" focusable="false">
+      <path d="M16 4 5 27h4.6l2.3-5.2h8.2l2.3 5.2H27L16 4Zm-2.5 14L16 12l2.5 6h-5Z" fill="currentColor"/>
+    </svg>
+  </span>
+  <div class="cab-texto">
+    <h1 class="cab-nombre">ATENEA</h1>
+    <p class="cab-sub">
+      <span id="estado" class="estado" role="status" aria-live="polite">
+        <span class="punto" id="estado-punto"></span>
+        <span id="estado-texto">Comprobando estado...</span>
+      </span>
+      <span class="sep" aria-hidden="true">·</span>
+      <span id="corpus" class="corpus">documentos locales</span>
+    </p>
+  </div>
+  <span id="cab-modo" class="cab-modo" aria-live="polite">Modo Auto</span>
+  <button type="button" id="btn-limpiar" class="btn-icono" aria-label="Nueva conversación" title="Nueva conversación">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+      <path d="M12 5V2L7 6l5 4V7a5 5 0 1 1-5 5H5a7 7 0 1 0 7-7Z" fill="currentColor"/>
+    </svg>
+  </button>
+</header>

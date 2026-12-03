@@ -1,0 +1,143 @@
+{
+  "fecha": "2026-12-03T01:11:44-05:00",
+  "llama_server": {
+    "url": "http://127.0.0.1:9932",
+    "modelo": "qwen2.5-0.5b-instruct-q8_0.gguf",
+    "argumentos": "-c 4096 -t 6 -ngl 0 (como arrancar_demo.ps1)"
+  },
+  "max_tokens": 120,
+  "temperature": 0,
+  "prompt_sistema": "app.llm.SISTEMA_ABIERTO",
+  "repeticion_min": 0.6,
+  "filas": [
+    {
+      "repeticiones_parrafo": 0,
+      "caracteres_entrada": 454,
+      "tokens_tokenize": 119,
+      "prompt_tokens_usage": 132,
+      "tokens_entrada_mas_max_salida": 239,
+      "latencias_ms": [
+        1889,
+        1846
+      ],
+      "latencia_mediana_ms": 1867,
+      "finish_reason": "stop",
+      "senal": null,
+      "texto": "El texto menciona que el ciclo del agua se divide en dos etapas: el ciclo de la reserva y el ciclo de la filtración."
+    },
+    {
+      "repeticiones_parrafo": 3,
+      "caracteres_entrada": 970,
+      "tokens_tokenize": 284,
+      "prompt_tokens_usage": 297,
+      "tokens_entrada_mas_max_salida": 404,
+      "latencias_ms": [
+        3862,
+        3068
+      ],
+      "latencia_mediana_ms": 3465,
+      "finish_reason": "stop",
+      "senal": null,
+      "texto": "El texto describe cómo el agua se evapora de mares y ríos, se condensa en nubes, cae como lluvia o nieve y se infiltra en el suelo."
+    },
+    {
+      "repeticiones_parrafo": 8,
+      "caracteres_entrada": 1830,
+      "tokens_tokenize": 559,
+      "prompt_tokens_usage": 572,
+      "tokens_entrada_mas_max_salida": 679,
+      "latencias_ms": [
+        4906,
+        4691
+      ],
+      "latencia_mediana_ms": 4798,
+      "finish_reason": "stop",
+      "senal": null,
+      "texto": "El texto anterior describe el ciclo del agua, que es el proceso en que la agua se evapora de mares y ríos, se condensa en nubes, cae como lluvia o nieve y se infiltra en el suelo."
+    },
+    {
+      "repeticiones_parrafo": 18,
+      "caracteres_entrada": 3550,
+      "tokens_tokenize": 1109,
+      "prompt_tokens_usage": 1122,
+      "tokens_entrada_mas_max_salida": 1229,
+      "latencias_ms": [
+        8123,
+        9184
+      ],
+      "latencia_mediana_ms": 8653,
+      "finish_reason": "stop",
+      "senal": null,
+      "texto": "El texto anterior describe el ciclo del agua, que es el proceso en que la agua se evapora de mares y ríos, se condensa en nubes, cae como lluvia o nieve y se repone en el suelo."
+    },
+    {
+      "repeticiones_parrafo": 30,
+      "caracteres_entrada": 5614,
+      "tokens_tokenize": 1769,
+      "prompt_tokens_usage": 1782,
+      "tokens_entrada_mas_max_salida": 1889,
+      "latencias_ms": [
+        13544,
+        13328
+      ],
+      "latencia_mediana_ms": 13436,
+      "finish_reason": "stop",
+      "senal": null,
+      "texto": "El texto anterior describe el ciclo del agua, que es el proceso en que la agua se evapora de mares y ríos, se condensa en nubes, cae como lluvia o nieve y se infiltra en el suelo."
+    },
+    {
+      "repeticiones_parrafo": 45,
+      "caracteres_entrada": 8194,
+      "tokens_tokenize": 2594,
+      "prompt_tokens_usage": 2607,
+      "tokens_entrada_mas_max_salida": 2714,
+      "latencias_ms": [
+        22012,
+        22223
+      ],
+      "latencia_mediana_ms": 22117,
+      "finish_reason": "stop",
+      "senal": null,
+      "texto": "El texto anterior describe el ciclo del agua, que es el proceso en que la agua se evapora de mares y ríos, se condensa en nubes, cae como lluvia o nieve y se repone en los cuerpos de agua o se infiltra en el suelo."
+    },
+    {
+      "repeticiones_parrafo": 60,
+      "caracteres_entrada": 10774,
+      "tokens_tokenize": 3419,
+      "prompt_tokens_usage": 3432,
+      "tokens_entrada_mas_max_salida": 3539,
+      "latencias_ms": [
+        26529,
+        26294
+      ],
+      "latencia_mediana_ms": 26411,
+      "finish_reason": "stop",
+      "senal": null,
+      "texto": "El texto anterior se refiere a un ciclo de agua, que describe cómo el agua se evapora de mares y ríos, se condensa en nubes, cae como lluvia o nieve y vuelve a los cuerpos de agua o se infiltra en el suelo."
+    }
+  ],
+  "propuesta": {
+    "ATENEA_LOCAL_PRESUPUESTO_TOKENS": 1229,
+    "regla": "mayor tokens_entrada_mas_max_salida medido cuya latencia mediana no supera la mitad de ATENEA_LOCAL_TIMEOUT_S (20 s por defecto en app/config.py) y cuya salida no muestra ninguna señal",
+    "filas_que_cumplen": [
+      239,
+      404,
+      679,
+      1229
+    ],
+    "tokenize_disponible": true,
+    "caracteres_por_token_medidos": [
+      3.82,
+      3.42,
+      3.27,
+      3.2,
+      3.17,
+      3.16,
+      3.15
+    ],
+    "caracteres_por_token_estimacion_respaldo": 3.15,
+    "nota_estimacion": "si /tokenize no responde, se estima ceil(caracteres / caracteres_por_token_estimacion_respaldo) y la traza marca estimado=true; el mínimo medido sobreestima tokens, que es el lado prudente",
+    "limite_observado": "con ATENEA_LOCAL_TIMEOUT_S=20 s, las entradas de 2714 y 3539 tokens (22,1 s y 26,4 s de mediana) superarían el timeout local",
+    "nota_alcance": "POST /chat limita el mensaje a 500 caracteres (mensaje_max); con el prompt de sistema, la entrada real queda muy por debajo del presupuesto propuesto, así que en el uso actual auto intenta casi siempre el local primero"
+  }
+}

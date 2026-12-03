@@ -1,0 +1,16 @@
+---
+// Única página: app de chat. Astro la genera como HTML estático; el comportamiento está en src/lib/ui.ts.
+import Base from "../layouts/Base.astro";
+import Conversacion from "../components/Conversacion.astro";
+import Consulta from "../components/Consulta.astro";
+import Aprobacion from "../components/Aprobacion.astro";
+---
+<Base>
+  <Conversacion />
+  <Consulta />
+  <Aprobacion />
+</Base>
+
+<script>
+  import "../lib/ui.ts";
+</script>

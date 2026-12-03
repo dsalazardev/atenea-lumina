@@ -1,0 +1,25 @@
+# npm run check / npm run build | 2026-12-03T06:39:55Z | ASTRO_TELEMETRY_DISABLED=1 | tras panel de fuentes enfocable
+npm notice run atenea-lumina-frontend@0.2.0 check
+npm notice run tsc --noEmit -p tsconfig.json
+npm_run_check_exit=0
+npm notice run atenea-lumina-frontend@0.2.0 build
+npm notice run astro build
+01:40:04 [types] Generated 180ms
+01:40:04 [build] output: "static"
+01:40:04 [build] mode: "static"
+01:40:04 [build] directory: C:\Users\USUARIO\OneDrive\Escritorio\ARCHIVOS\DESARROLLO\atenea-lumina\frontend\dist\
+01:40:04 [build] Collecting build info...
+01:40:04 [build] ✓ Completed in 227ms.
+01:40:04 [build] Building static entrypoints...
+01:40:05 [vite] ✓ built in 524ms
+01:40:05 [vite] ✓ built in 66ms
+01:40:05 [build] Rearranging server assets...
+
+ generating static routes 
+01:40:05   ├─ /index.html (+42ms) 
+01:40:05 ✓ Completed in 153ms.
+
+01:40:05 [build] ✓ Completed in 964ms.
+01:40:05 [build] 1 page(s) built in 1.20s
+01:40:05 [build] Complete!
+npm_run_build_exit=0

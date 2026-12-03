@@ -1,0 +1,51 @@
+{
+  "tarea": "7.2",
+  "fecha_utc": "2026-12-03T06:28:48+00:00",
+  "configuracion": {
+    "ATENEA_ROUTER_MODE": "remote_only",
+    "ATENEA_REMOTE_ENABLED": "true",
+    "modo": "abierto",
+    "puerto_app": 8001,
+    "origen_clave": "backend/.env cargado solo en el proceso del servidor"
+  },
+  "pregunta": "¿Qué es la fotosíntesis?",
+  "http_status_app": 200,
+  "latencia_cliente_ms": 2838,
+  "latencia_respuesta_ms": 2797,
+  "proveedor": "remoto",
+  "modelo": "deepseek-v4.1-flash",
+  "sin_evidencia": true,
+  "citas": [],
+  "respuesta_caracteres": 279,
+  "respuesta": "La fotosíntesis es el proceso mediante el cual las plantas, algas y algunas bacterias usan la luz solar para transformar dióxido de carbono y agua en compuestos orgánicos, liberando oxígeno. Ocurre principalmente en los cloroplastos, donde la clorofila capta la energía luminosa.",
+  "inferencias_traza": [
+    {
+      "proveedor": "remoto",
+      "modelo": "deepseek-v4.1-flash",
+      "latencia_ms": 2785,
+      "fallback": false,
+      "motivo": "remote_only",
+      "error_codigo": null
+    }
+  ],
+  "health_remoto_antes": {
+    "estado": "ok",
+    "configurado": true,
+    "habilitado": true,
+    "modelo": "deepseek-v4.1-flash",
+    "ultimo_error": null
+  },
+  "health_remoto_despues": {
+    "estado": "ok",
+    "configurado": true,
+    "habilitado": true,
+    "modelo": "deepseek-v4.1-flash",
+    "ultimo_error": null
+  },
+  "verificacion_booleana_secretos": {
+    "descripcion": "presencia de la clave, de la sesión del proveedor, del esquema de autorización o del dominio del proveedor",
+    "evidencia": false,
+    "log_servidor": false,
+    "sqlite": false
+  }
+}

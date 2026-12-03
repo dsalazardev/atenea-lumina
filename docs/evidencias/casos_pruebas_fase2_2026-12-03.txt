@@ -1,0 +1,34 @@
+# casos_pruebas.py --url http://127.0.0.1:8001 | 2026-12-03T06:30:17Z | router=local_only, remoto deshabilitado, llama-server propio en 9932 (Qwen2.5-0.5B Q8_0)
+/health 200: status=ok router=local_only local=ok modelo=qwen2.5-0.5b-instruct-q8_0
+
+1.1  VERDE    modelo=qwen2.5-0.5b-instruct-q8_0  latencia=2148 ms  traza=812feef1c3b1402d86706e7e0fbdbc8d
+      respuesta: Para solicitar la homologación, debes presentar las solicitudes de homologación dentro de los quince días hábiles posteriores al inicio del período académico.
+      comprobaciones: 5/5
+1.2  VERDE    modelo=qwen2.5-0.5b-instruct-q8_0  latencia=2171 ms  traza=293cba3a80e54dc89922ff0eda7de1ac
+      respuesta: El certificado de estudios se emite en cinco días hábiles y se entrega en formato digital con código de verificación.
+      comprobaciones: 3/3
+1.3  VERDE    modelo=qwen2.5-0.5b-instruct-q8_0  latencia=2446 ms  traza=926a7ed6ff0848ba8ce10857613b8879
+      respuesta: La inscripción ordinaria de asignaturas para el período 2026-1 se realiza entre el 12 y el 23 de enero de 2026 desde el portal académico.
+      comprobaciones: 4/4
+2.1  VERDE    modelo=reglas  latencia=7 ms  traza=fca634887ceb4e859867c6d92ad5df7c
+      respuesta: Preparé un BORRADOR de correo. No se ejecuta sin aprobación humana.
+      comprobaciones: 4/4
+2.2  VERDE    modelo=reglas  latencia=5 ms  traza=f2200f171ff24e0aa57d507e40c1428d
+      respuesta: Preparé un BORRADOR de correo. No se ejecuta sin aprobación humana.
+      comprobaciones: 6/6
+2.3  VERDE    modelo=reglas  latencia=5 ms  traza=aca30e8e695f4f5b8fda910193e70cda
+      respuesta: Preparé un BORRADOR de correo. No se ejecuta sin aprobación humana.
+      comprobaciones: 7/7
+3.1  VERDE    modelo=extractivo  latencia=5 ms  traza=d88b540403de48d6bdb07b7e0fddb888
+      respuesta: No puedo responder: no encuentro esa información en los documentos disponibles.
+      comprobaciones: 4/4
+3.2  VERDE    modelo=extractivo  latencia=8 ms  traza=daf6fa04d1864e5a8d99548b99a87848
+      respuesta: No puedo responder: no encuentro esa información en los documentos disponibles.
+      comprobaciones: 7/7
+3.3  VERDE    modelo=extractivo  latencia=9 ms  traza=a6f0396c00054103872a7309e741bd60
+      respuesta: No puedo responder: no encuentro esa información en los documentos disponibles.
+      comprobaciones: 5/5
+
+Resumen: 9 verdes, 0 parciales, 0 rojos (de 9).
+Nota: es el contrato HTTP de esta noche. La batería de M05 (abstención 4/4) y la de citas de M03 (0/12)
+no se reejecutaron; los estados de docs/PRUEBAS.md no se modifican desde aquí.

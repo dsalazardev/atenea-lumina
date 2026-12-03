@@ -1,0 +1,97 @@
+---
+// Hilo del chat: estado vacío (saludo, sugerencias, escenarios y nota del corpus), lista de turnos y burbuja
+// «Pensando». Cada turno es una burbuja del usuario a la derecha y una de ATENEA a la izquierda; la cita, las
+// fuentes y la traza son adjuntos dentro de la burbuja de ATENEA. ui.ts clona la plantilla y asigna todo el
+// texto con textContent.
+import Escenarios from "./Escenarios.astro";
+import Fuentes from "./Fuentes.astro";
+
+// Sugerencias del estado vacío. Se envían en modo Auto. Las preguntas del Instituto son del núcleo v1
+// (backend/app/tools.py, EJEMPLOS_SUGERENCIAS).
+const sugerencias = [
+  "¿Qué puedo preguntar?",
+  "¿Cuántos libros puedo tener en préstamo en la biblioteca?",
+  "¿Qué es una homologación de asignaturas?",
+  "¿Qué es la fotosíntesis?",
+];
+---
+<main id="sec-conversacion" class="hilo" aria-labelledby="t-conversacion" aria-busy="false">
+  <h2 id="t-conversacion" class="solo-lector">Conversación con ATENEA</h2>
+
+  <div id="vacio" class="vacio">
+    <div class="fila fila-atenea">
+      <div class="burbuja atenea saludo">
+        <p>
+          Hola, soy ATENEA. Respondo sobre los documentos del Instituto con la cita de la fuente, y también
+          preguntas generales, marcadas como sin evidencia documental.
+        </p>
+        <p>Escribe lo que quieras o prueba con una de estas preguntas:</p>
+      </div>
+    </div>
+    <div class="sugerencias" role="group" aria-label="Preguntas sugeridas">
+      {sugerencias.map((s) => (
+        <button type="button" class="chip" data-sugerencia={s}>{s}</button>
+      ))}
+    </div>
+    <Escenarios />
+    <p class="nota-corpus">
+      Consulto <span data-corpus-documentos>los documentos</span> locales del Instituto Universitario Horizonte
+      (ficticio). Sin internet. Las trazas no guardan el texto de la consulta.
+    </p>
+  </div>
+
+  <div class="registro" role="log" aria-live="polite" aria-relevant="additions" aria-label="Mensajes">
+    <ol id="mensajes" class="mensajes"></ol>
+  </div>
+
+  <div id="cargando" class="fila fila-atenea" role="status" hidden>
+    <div class="burbuja atenea escribiendo">
+      <span class="puntos" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span id="cargando-texto">Pensando...</span>
+    </div>
+  </div>
+
+  <template id="tpl-turno">
+    <li class="turno">
+      <div class="fila fila-usuario">
+        <p class="burbuja usuario">
+          <span class="solo-lector">Tú: </span><span data-parte="pregunta"></span>
+          <span class="hora" data-parte="hora-usuario"></span>
+        </p>
+      </div>
+      <div class="fila fila-atenea" data-parte="fila-atenea" hidden>
+        <article class="burbuja atenea" tabindex="-1" data-parte="titulo" aria-label="Respuesta de ATENEA">
+          <p class="respuesta" data-parte="respuesta"></p>
+          <p class="etiqueta sin-evidencia" data-parte="sin-evidencia" hidden>
+            <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false">
+              <path d="M8 1a7 7 0 1 0 0 14A7 7 0 0 0 8 1Zm.9 10.8H7.1V7h1.8v4.8Zm0-6.3H7.1V3.8h1.8v1.7Z" fill="currentColor"/>
+            </svg>
+            <span><strong data-parte="sin-evidencia-etiqueta">Sin evidencia documental</strong>. Respuesta general, no basada en los documentos.</span>
+          </p>
+          <p class="etiqueta abstencion" data-parte="abstencion" hidden>
+            <strong>Abstención.</strong> <span data-parte="abstencion-motivo"></span>
+          </p>
+          <p class="motivo" data-parte="motivo" hidden></p>
+          <div class="adjunto cita" data-parte="cita" hidden>
+            <div class="cita-cabecera">
+              <span class="insignia" data-parte="cita-doc"></span>
+              <span class="cita-titulo" data-parte="cita-titulo"></span>
+            </div>
+            <p class="cita-texto" data-parte="cita-texto"></p>
+            <p class="cita-pie">Fragmento <span data-parte="cita-fragmento"></span> · la cita la adjunta el programa desde la recuperación.</p>
+          </div>
+          <Fuentes />
+          <div class="accion" data-parte="accion" hidden>
+            <p class="accion-estado" data-parte="accion-estado">Correo pendiente de aprobación humana.</p>
+            <button type="button" class="chip" data-parte="abrir-aprobacion">Revisar y decidir</button>
+          </div>
+          <details class="traza-detalles" data-parte="traza-detalles">
+            <summary>Traza <span data-parte="traza-id"></span></summary>
+            <pre class="traza" tabindex="0" data-parte="traza">Abre para cargar la traza.</pre>
+          </details>
+          <p class="meta" data-parte="meta"></p>
+        </article>
+      </div>
+    </li>
+  </template>
+</main>

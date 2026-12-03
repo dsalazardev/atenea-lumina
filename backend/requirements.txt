@@ -1,0 +1,9 @@
+# Dependencias del slice del Demo Day (instaladas con uv en backend\.venv, CPython 3.14.7).
+# Versiones resueltas el 2026-12-02; se fijan para repetir la demo sin sorpresas.
+fastapi==0.165.0
+uvicorn==0.55.0
+rank-bm25==0.2.2
+httpx==0.29.0
+pytest==9.2.0
+# Carga de backend\.env al arrancar (2026-12-02); el proceso manda sobre el archivo (override=False).
+python-dotenv==1.2.4

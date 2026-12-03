@@ -1,0 +1,3 @@
+# Demo local de ATENEA Lumina: no indexar.
+User-agent: *
+Disallow: /

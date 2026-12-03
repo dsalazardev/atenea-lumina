@@ -1,0 +1,72 @@
+{
+  "fecha": "2026-12-02",
+  "hora_local": "20:14 -05",
+  "cpu": "AMD Ryzen 5 PRO 4650U with Radeon Graphics",
+  "nucleos_fisicos": 6,
+  "hilos_logicos": 12,
+  "ram_total_bytes": 14890291200,
+  "ram_libre_con_servidor_bytes": 5277257728,
+  "ram_libre_sin_servidor_bytes": 5911187456,
+  "llama_cpp": "b12774 (version 1.1.0-dev, commit 171527522)",
+  "modelo": "qwen2.5-0.5b-instruct-q8_0.gguf",
+  "tamano_modelo_bytes": 675710816,
+  "servidor": "llama-server -c 4096 -t 6 -ngl 0 --host 127.0.0.1 --port 8081",
+  "pico_rss_bytes": 670531584,
+  "memoria_privada_bytes": 225251328,
+  "prompt": "¿Cuántos días hábiles tengo para solicitar la homologación? Responde en una frase.",
+  "runs": [
+    {
+      "run": 1,
+      "ttft_s": 0.3273,
+      "total_s": 0.963,
+      "answer": "Para solicitar la homologación, necesito que me proporciones más detalles sobre el proyecto o servicio que estás solicitando.",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 52,
+        "prompt_ms": 324.424,
+        "prompt_per_token_ms": 6.238923076923077,
+        "prompt_per_second": 160.28407269499175,
+        "predicted_n": 29,
+        "predicted_ms": 635.316,
+        "predicted_per_token_ms": 22.689857142857143,
+        "predicted_per_second": 44.072556019366736
+      }
+    },
+    {
+      "run": 2,
+      "ttft_s": 0.3157,
+      "total_s": 0.932,
+      "answer": "Para solicitar la homologación, necesito que me proporciones más detalles sobre el proyecto o servicio que estás solicitando.",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 52,
+        "prompt_ms": 313.187,
+        "prompt_per_token_ms": 6.022826923076924,
+        "prompt_per_second": 166.03498868088394,
+        "predicted_n": 29,
+        "predicted_ms": 615.979,
+        "predicted_per_token_ms": 21.99925,
+        "predicted_per_second": 45.45609509415093
+      }
+    },
+    {
+      "run": 3,
+      "ttft_s": 0.3392,
+      "total_s": 0.923,
+      "answer": "Para solicitar la homologación, necesito que me proporciones más detalles sobre el proyecto o servicio que estás solicitando.",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 52,
+        "prompt_ms": 336.568,
+        "prompt_per_token_ms": 6.4724615384615385,
+        "prompt_per_second": 154.50072496494022,
+        "predicted_n": 29,
+        "predicted_ms": 583.143,
+        "predicted_per_token_ms": 20.826535714285715,
+        "predicted_per_second": 48.015666826147275
+      }
+    }
+  ],
+  "mediana_ttft_s": 0.3273,
+  "mediana_tok_s": 45.46
+}

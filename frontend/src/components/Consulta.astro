@@ -1,0 +1,29 @@
+---
+// Compositor fijo abajo: selector de modo compacto (Auto por defecto), aviso corto, área de texto que crece,
+// contador y botón de enviar. Ctrl+Enter envía. Las sugerencias se envían en Auto; los escenarios, en Evidencia.
+---
+<footer id="sec-consulta" class="compositor" aria-busy="false">
+  <p id="error" class="error" role="alert" hidden></p>
+  <form id="form-consulta" autocomplete="off">
+    <div class="compositor-barra">
+      <div class="segmentado" role="radiogroup" aria-label="Modo" aria-describedby="modo-aviso">
+        <label><input type="radio" name="modo" value="auto" checked><span>Auto</span></label>
+        <label><input type="radio" name="modo" value="evidencia"><span>Evidencia</span></label>
+        <label><input type="radio" name="modo" value="abierto"><span>Abierto</span></label>
+      </div>
+      <span id="contador" class="contador" aria-live="off">0/500</span>
+    </div>
+    <p id="modo-aviso" class="modo-aviso auto">Auto: documentos con cita o respuesta general sin evidencia</p>
+    <div class="compositor-fila">
+      <label for="mensaje" class="solo-lector">Mensaje para ATENEA (máximo 500 caracteres, Ctrl+Enter envía)</label>
+      <textarea id="mensaje" name="mensaje" rows="1" maxlength="500" required placeholder="Escribe un mensaje"
+        aria-describedby="contador ayuda-envio"></textarea>
+      <button type="submit" id="btn-enviar" class="btn-enviar" aria-label="Enviar">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+          <path d="M3.4 20.4 21 12 3.4 3.6 3.4 10l12.6 2-12.6 2z" fill="currentColor"/>
+        </svg>
+      </button>
+    </div>
+    <p id="ayuda-envio" class="solo-lector">Ctrl+Enter envía el mensaje.</p>
+  </form>
+</footer>

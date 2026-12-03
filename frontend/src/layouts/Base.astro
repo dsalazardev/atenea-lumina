@@ -1,0 +1,27 @@
+---
+// Documento base de la app de chat: cabecera fija, hilo con scroll propio y compositor abajo (grid de 100dvh).
+// Sin fuentes, imágenes ni recursos externos.
+import "../styles/global.css";
+import BarraEstado from "../components/BarraEstado.astro";
+
+interface Props {
+  titulo?: string;
+}
+const { titulo = "ATENEA Lumina" } = Astro.props;
+---
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <title>{titulo}</title>
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <div class="app">
+    <BarraEstado />
+    <slot />
+  </div>
+</body>
+</html>

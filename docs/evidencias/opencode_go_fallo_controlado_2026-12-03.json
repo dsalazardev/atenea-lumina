@@ -1,0 +1,62 @@
+{
+  "tarea": "7.3",
+  "fecha_utc": "2026-12-03T06:29:37+00:00",
+  "nota": "7.2 respondió 200 (opencode_go_app_2026-12-03.json). Esta prueba fuerza el camino de fallo de 7.3 contra el proveedor real con una clave ficticia inválida en el entorno del proceso; no usa la clave real.",
+  "configuracion": {
+    "ATENEA_ROUTER_MODE": "remote_only",
+    "ATENEA_REMOTE_ENABLED": "true",
+    "clave": "ficticia, solo en el entorno del proceso",
+    "modo": "abierto"
+  },
+  "health_remoto_antes": {
+    "estado": "ok",
+    "configurado": true,
+    "habilitado": true,
+    "modelo": "deepseek-v4.1-flash",
+    "ultimo_error": null
+  },
+  "consultas": [
+    {
+      "intento": 1,
+      "http_status_app": 200,
+      "latencia_cliente_ms": 300,
+      "respuesta": "El modo abierto no está disponible ahora: ningún modelo pudo responder.",
+      "proveedor": "remoto",
+      "modelo": "no_disponible",
+      "sin_evidencia": true,
+      "inferencias_traza": [
+        {
+          "proveedor": "remoto",
+          "modelo": "no_disponible",
+          "latencia_ms": 247,
+          "fallback": true,
+          "motivo": "modo_abierto_error",
+          "error_codigo": "remoto_auth"
+        }
+      ],
+      "pasos_router": [
+        "modo_router=remote_only | orden=remoto | motivo=remote_only | presupuesto=no_configurado"
+      ]
+    },
+    {
+      "intento": 2,
+      "http_status_app": 200,
+      "latencia_cliente_ms": 37,
+      "respuesta": "El modo abierto no está disponible ahora: ningún modelo pudo responder.",
+      "proveedor": "remoto",
+      "modelo": "no_disponible",
+      "sin_evidencia": true,
+      "inferencias_traza": [],
+      "pasos_router": [
+        "modo_router=remote_only | orden=ninguno | motivo=remoto_no_disponible | presupuesto=no_configurado"
+      ]
+    }
+  ],
+  "health_remoto_despues": {
+    "estado": "error",
+    "configurado": true,
+    "habilitado": true,
+    "modelo": "deepseek-v4.1-flash",
+    "ultimo_error": "remoto_auth"
+  }
+}

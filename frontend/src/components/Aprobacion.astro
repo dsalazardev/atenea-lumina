@@ -1,0 +1,19 @@
+---
+// Hoja de aprobación humana de redactar_correo (diálogo modal). La política y el TTL viven en FastAPI
+// (backend/app/flujo.py). Escape cierra la hoja sin decidir; la burbuja del turno permite reabrirla.
+---
+<dialog id="sec-aprobacion" class="hoja" aria-labelledby="t-aprobacion">
+  <h2 id="t-aprobacion" tabindex="-1">Aprobación humana requerida</h2>
+  <p class="ayuda">Acción sensible: <code>redactar_correo</code>. El correo es simulado y nunca se envía.</p>
+  <dl class="campos">
+    <dt>Destinatario</dt><dd id="ap-destinatario"></dd>
+    <dt>Asunto</dt><dd id="ap-asunto"></dd>
+    <dt>Cuerpo</dt><dd id="ap-cuerpo"></dd>
+  </dl>
+  <p id="ap-resultado" class="resultado" role="status" tabindex="-1" hidden></p>
+  <div class="acciones">
+    <button type="button" id="btn-denegar" class="btn peligro">Denegar</button>
+    <button type="button" id="btn-aprobar" class="btn primario">Aprobar</button>
+    <button type="button" id="btn-cerrar-aprobacion" class="btn secundario" hidden>Cerrar</button>
+  </div>
+</dialog>

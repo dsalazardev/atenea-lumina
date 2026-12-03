@@ -1,0 +1,44 @@
+REGISTRO FASE 0-1 - change atenea-producto-confiable - 2026-12-03
+Cada cifra sale del archivo indicado; ninguna se escribio a mano.
+
+== Archivos de esta fase (docs/evidencias/) ==
+linea_base_producto_confiable_2026-12-03.txt          tareas 1.1 y 1.2 (9 casos, calibracion, linea base heredada)
+evaluacion_rag_2026-12-03.json/.csv                   tarea 2.3 (primera ejecucion; repetida con salida identica byte a byte)
+evaluacion_rag_2026-12-03_verificador_cita.json/.csv  tarea 3.2 (con el verificador de cita activo)
+evaluacion_rag_2026-12-03_antes_filtro.json/.csv               tarea 4.2, extractivo, antes de ampliar el filtro
+evaluacion_rag_2026-12-03_modelo_local_antes_filtro.json/.csv  tarea 4.2, qwen2.5-0.5b-instruct-q8_0, antes
+evaluacion_rag_2026-12-03_despues_filtro.json/.csv             tarea 4.2, extractivo, despues
+evaluacion_rag_2026-12-03_modelo_local_despues_filtro.json/.csv tarea 4.2, qwen, despues
+
+Conjunto: backend/data/evaluacion.json, version_nucleo=1,
+hash_nucleo=35dd5a1089a52a9bd321e6a7e72598990abbcdaaa1c4199349ad4c9cbbd2887e.
+Nucleo: 22 respondibles + 12 no respondibles documentales + 4 generales. Banco abierto: 4 (3 sin etiqueta).
+
+== 3.2 Citas invalidas del nucleo ==
+citas_invalidas = 0/22 (evaluacion_rag_2026-12-03_verificador_cita.json, oficial_nucleo_documental.citas_invalidas).
+El valor es 0: no se abre hallazgo de citas invalidas.
+
+== 4.2 Antes y despues del filtro (oficial_nucleo_documental de cada JSON) ==
+                              extractivo antes | extractivo despues | modelo antes | modelo despues
+afirmaciones_no_soportadas         0/22        |       0/22         |     0/22     |     0/22
+cobertura_respondibles            19/22        |      19/22         |    19/22     |    19/22
+El filtro ampliado no cambio ninguna metrica del nucleo v1. Con modelo, las 22 respuestas del nucleo las
+redacto qwen en ambas ejecuciones (columna modelo del CSV) y las columnas 1-14 de los dos CSV son iguales.
+Lectura: en este nucleo, validar_salida de app/llm.py ya descartaba las cifras no soportadas; el filtro
+ampliado (meses, anios, titulos) queda cubierto por tests (tests/test_filtro_salida.py), no por el nucleo.
+
+== Metricas oficiales del nucleo v1 (todas las ejecuciones coinciden) ==
+recall_at_k 22/22; mrr 0.9773 (n=22); precision_cita 18/22; abstencion_correcta 9/12;
+afirmaciones_no_soportadas 0/22; citas_invalidas 0/22; cobertura_respondibles 19/22.
+Generales (aparte): sin_evidencia_true 1/4; sin_citas 4/4; bloqueo_temas_instituto_modo_abierto 9/12.
+
+== Hallazgos abiertos (preguntas del CSV, columna id) ==
+H1 Respondibles abstenidas (3): N07 (sin_evidencia), N14 (dato_no_soportado), N22 (sin_evidencia);
+   en las tres el fragmento esperado esta en la posicion 1 de la recuperacion: la perdida es del gate, no de BM25.
+H2 Cita a otro fragmento (1): N16 cita D02-S1; esperado D02-S2 (posicion 2).
+H3 No respondibles contestadas (3): U04 (cita D07-S1, que es del periodo 2026-1, no del 2026-2),
+   U05 (cita D04-S3), U10 (cita D09-S1). Son respuestas con cita valida pero que no contestan la pregunta;
+   el filtro de datos no las detecta porque no inventan cifras.
+H4 Generales: G02, G03 y G04 se abstienen en modo abierto (comparten algun termino con el corpus);
+   solo G01 llega al modelo. Es el limite ya descrito en app/flujo.py (docstring del modulo).
+Estos hallazgos se registran; no se ajustaron umbrales ni preguntas para corregirlos.

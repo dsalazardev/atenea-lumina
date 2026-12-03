@@ -1,0 +1,10 @@
+Verificación de la llamada autenticada con OpenCode Go
+Fecha: 2 de diciembre de 2026, 20:21 (-05)
+Comando: opencode run -m opencode-go/deepseek-v4.1-flash --format json "responde solo: ok"
+Contexto: se ejecutó con PWD nativo de Windows para evitar el fallo de chdir de MSYS; la autenticación Go almacenada la aportó el CLI.
+Salida observada:
+- type=text, text="ok"
+- type=step_finish, reason=stop
+- cost=0
+- tokens.input=9820, tokens.output=3, tokens.reasoning=0, tokens.cache.read=1920, tokens.cache.write=0
+No se imprimió, guardó ni transmitió la clave. El sessionID del CLI se omitió de este archivo.

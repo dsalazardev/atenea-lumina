@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ATENEA Lumina</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="barra">
+    <div class="marca">
+      <strong>ATENEA Lumina</strong>
+      <span class="sub">Orientación académica con evidencia · Instituto Universitario Horizonte (ficticio)</span>
+    </div>
+    <div id="estado" class="estado" role="status" aria-live="polite">
+      <span class="punto" id="estado-punto"></span>
+      <span id="estado-texto">Comprobando estado...</span>
+    </div>
+  </header>
+
+  <main class="contenedor">
+    <section class="tarjeta" aria-labelledby="t-consulta">
+      <h1 id="t-consulta">Consulta</h1>
+      <div class="escenarios" role="group" aria-label="Escenarios del Demo Day">
+        <button type="button" class="btn secundario" data-escenario="1">1 · Comprender y responder</button>
+        <button type="button" class="btn secundario" data-escenario="2">2 · De la respuesta a la acción</button>
+        <button type="button" class="btn secundario" data-escenario="3">3 · Reconocer los límites</button>
+      </div>
+      <form id="form-consulta" autocomplete="off">
+        <label for="mensaje" class="etiqueta">Escribe tu pregunta (máximo 500 caracteres)</label>
+        <textarea id="mensaje" name="mensaje" rows="3" maxlength="500" required></textarea>
+        <div class="acciones">
+          <span id="contador" class="ayuda">0 / 500</span>
+          <button type="submit" id="btn-enviar" class="btn primario">Enviar</button>
+        </div>
+      </form>
+      <p id="error" class="error" role="alert" hidden></p>
+    </section>
+
+    <section id="sec-respuesta" class="tarjeta" aria-labelledby="t-respuesta" hidden>
+      <h2 id="t-respuesta">Respuesta</h2>
+      <p id="respuesta" class="respuesta"></p>
+      <p id="meta" class="ayuda"></p>
+      <div id="abstencion" class="aviso" hidden>
+        <strong>Abstención.</strong> <span id="abstencion-motivo"></span>
+      </div>
+      <article id="cita" class="cita" hidden>
+        <header class="cita-cabecera">
+          <span class="insignia" id="cita-doc"></span>
+          <span id="cita-titulo" class="cita-titulo"></span>
+        </header>
+        <p id="cita-texto" class="cita-texto"></p>
+        <p class="ayuda">Fragmento <span id="cita-fragmento"></span> · la cita la adjunta el programa desde la recuperación.</p>
+      </article>
+    </section>
+
+    <section id="sec-aprobacion" class="tarjeta alerta" aria-labelledby="t-aprobacion" hidden>
+      <h2 id="t-aprobacion">Aprobación humana requerida</h2>
+      <p class="ayuda">Acción sensible: <code>redactar_correo</code>. El correo es simulado y nunca se envía.</p>
+      <dl class="campos">
+        <dt>Destinatario</dt><dd id="ap-destinatario"></dd>
+        <dt>Asunto</dt><dd id="ap-asunto"></dd>
+        <dt>Cuerpo</dt><dd id="ap-cuerpo"></dd>
+      </dl>
+      <div class="acciones">
+        <button type="button" id="btn-denegar" class="btn peligro">Denegar</button>
+        <button type="button" id="btn-aprobar" class="btn primario">Aprobar</button>
+      </div>
+      <p id="ap-resultado" class="resultado" hidden></p>
+    </section>
+
+    <section id="sec-traza" class="tarjeta" hidden>
+      <details id="traza-detalles">
+        <summary>Traza de la consulta <span id="traza-id" class="ayuda"></span></summary>
+        <pre id="traza" class="traza" tabindex="0"></pre>
+      </details>
+    </section>
+  </main>
+
+  <footer class="pie">
+    Modo local sin internet · Sin claves · Datos ficticios · Las trazas no guardan el texto de la consulta.
+  </footer>
+  <script src="/app.js"></script>
+</body>
+</html>
